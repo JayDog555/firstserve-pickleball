@@ -34,6 +34,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/etiquette.md` | `dist/guides/etiquette/index.html` |
 | `src/pages/kitchen-rule.md` | `dist/guides/kitchen-rule/index.html` |
 | `src/pages/scoring.md` | `dist/guides/scoring/index.html` |
+| `src/pages/serving-rules.md` | `dist/guides/serving-rules/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -55,6 +56,7 @@ National guides:
 - Etiquette (live)
 - The kitchen rule explained (live)
 - Pickleball scoring explained (live)
+- Pickleball serving rules explained (live)
 - Coach Referral Program (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):
@@ -62,7 +64,7 @@ City rollout (only live cities are linked on the site; coming-soon names are pla
 - West: Orange County, CA (live), Los Angeles, CA (live), San Diego, CA (live), Phoenix, AZ (live), Las Vegas, NV (live), Portland, OR (live), Seattle, WA (live), Salt Lake City, UT (live), Denver, CO (live)
 - South Central: Austin, TX (live), Dallas, TX (live), Houston, TX (live)
 - Midwest: Chicago, IL (live)
-- Southeast: Atlanta, Nashville, Charlotte, Tampa, Orlando, Miami, Naples, FL
+- Southeast: Atlanta, GA (live), Nashville, Charlotte, Tampa, Orlando, Miami, Naples, FL
 - Northeast: New York City, Boston, Philadelphia, Washington, DC
 
 Edit the rollout in `src/rollout.json`. When you add a matching `src/cities/<slug>.json` file, the hub turns that name into a link automatically.

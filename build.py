@@ -281,6 +281,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/etiquette/", base_path), "Etiquette for beginners"),
         (href_for("/guides/kitchen-rule/", base_path), "The kitchen rule"),
         (href_for("/guides/scoring/", base_path), "Scoring explained"),
+        (href_for("/guides/serving-rules/", base_path), "Serving rules"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -507,6 +508,7 @@ def write_page(
         "etiquette_href": href_for("/guides/etiquette/", base_path),
         "kitchen_href": href_for("/guides/kitchen-rule/", base_path),
         "scoring_href": href_for("/guides/scoring/", base_path),
+        "serving_href": href_for("/guides/serving-rules/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -521,6 +523,7 @@ def write_page(
         "aria_etiquette": nav_current(permalink, "/guides/etiquette/"),
         "aria_kitchen": nav_current(permalink, "/guides/kitchen-rule/"),
         "aria_scoring": nav_current(permalink, "/guides/scoring/"),
+        "aria_serving": nav_current(permalink, "/guides/serving-rules/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,

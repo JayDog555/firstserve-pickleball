@@ -1,0 +1,141 @@
+{
+  "slug": "atlanta-ga",
+  "name": "Atlanta, GA",
+  "region": "Georgia",
+  "intro": "A starter list, verified on the City of Atlanta Department of Parks and Recreation pickleball courts page at atlantaga.gov as of November 28, 2026. The City lists dedicated pickleball courts in five parks, tennis courts with permanent pickleball lines in more parks, outdoor play at five City racquet centers, and indoor pickleball at two recreation centers. Park courts are first-come, first-served unless you reserve through iParcs. Racquet centers require reservations. The two indoor recreation centers publish weekday hours and lend equipment at no charge, which makes them a low-cost first step. Questions go to the City at ParksReservationist@AtlantaGa.Gov. New to open play? Start with the national guides linked below, including our guides to serving rules and indoor drop-in, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Southside Park",
+      "address": "3460 Jonesboro Rd SE, Atlanta, GA 30354",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "6 dedicated pickleball courts, per the City list.",
+      "lights": null
+    },
+    {
+      "name": "Adams Park",
+      "address": "1620 Delowe Drive SW, Atlanta, GA 30311",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "4 dedicated pickleball courts, per the City list.",
+      "lights": null
+    },
+    {
+      "name": "Grove Park",
+      "address": "709 Hortense Pl NW, Atlanta, GA 30318",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "2 dedicated pickleball courts, per the City list.",
+      "lights": null
+    },
+    {
+      "name": "South Bend Park",
+      "address": "1955 Compton Dr. SE, Atlanta, GA 30315",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "2 dedicated pickleball courts, per the City list.",
+      "lights": null
+    },
+    {
+      "name": "A.D. Williams Park",
+      "address": "1154 James Jackson Pkwy NW, Atlanta, GA 30318",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "1 dedicated pickleball court, plus tennis courts with permanent pickleball lines, per the City list.",
+      "lights": null
+    },
+    {
+      "name": "Grant Park",
+      "address": "537 Park Ave SE, Atlanta, GA 30308",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "Shared tennis courts. The City asks players not to paint or chalk lines on tennis courts; use drop-down lines where none are painted. The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Tennis courts with permanent pickleball lines, per the City list. Court count not published.",
+      "lights": null
+    },
+    {
+      "name": "East Lake Park",
+      "address": "2617 Memorial Dr SE, Atlanta, GA 30317",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "Shared tennis courts. The City list does not state skill levels. Arrive early, ask players on site where newer players usually start, and follow the paddle-stack rotation.",
+      "fees": "Courts are first-come, first-served. The City page says you can reserve a park court through iParcs for $3 to $5 per hour.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Tennis courts with permanent pickleball lines, per the City list. Court count not published.",
+      "lights": null
+    },
+    {
+      "name": "Sharon Lester Racquet Center at Piedmont Park",
+      "address": "1320 Monroe Dr, Atlanta, GA 30306",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "Reservations are required. Call the center to ask about beginner programs or clinics before your first visit.",
+      "fees": "Fees not published on the City list. Reservations are required at racquet centers; book through the center's site or call.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Outdoor. One of two City racquet centers with permanent pickleball lines, per the City list. Managed by Agape Tennis & Pickleball Academy. Phone 404-205-5844.",
+      "lights": null
+    },
+    {
+      "name": "Joseph McGhee Racquet Center",
+      "address": "820 Beecher Ct SW, Atlanta, GA 30311",
+      "open_play_times": "Open play times not published on the City list.",
+      "beginner_friendly_notes": "Reservations are required. Call the center to ask about beginner programs or clinics before your first visit.",
+      "fees": "Fees not published on the City list. Reservations are required at racquet centers; book through the center's site or call.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Outdoor. One of two City racquet centers with permanent pickleball lines, per the City list. Managed by Agape Tennis & Pickleball Academy. Phone 404-855-5972.",
+      "lights": null
+    },
+    {
+      "name": "Anderson Recreation Center (indoor)",
+      "address": "120 Anderson Ave NW, Atlanta, GA 30314",
+      "open_play_times": "Tuesdays and Thursdays, 11:00 a.m. to 2:00 p.m., per the City list.",
+      "beginner_friendly_notes": "The City says equipment is available at no charge; speak to recreation center staff when you arrive. A practical option if you do not own a paddle yet.",
+      "fees": "Fees not published on the City list.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Indoor. Phone 404-799-2346.",
+      "lights": null
+    },
+    {
+      "name": "Peachtree Hills Recreation Center (indoor)",
+      "address": "308 Peachtree Hills Avenue NE, Atlanta, GA 30305",
+      "open_play_times": "Mondays, Wednesdays, and Thursdays, 10:00 a.m. to 1:00 p.m., per the City list.",
+      "beginner_friendly_notes": "The City says equipment is available at no charge; speak to recreation center staff when you arrive. A practical option if you do not own a paddle yet.",
+      "fees": "Fees not published on the City list.",
+      "source_url": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/list-of-pickleball-courts",
+      "source_label": "City of Atlanta pickleball courts list (atlantaga.gov)",
+      "last_checked": "2026-11-28",
+      "court_info": "Indoor. Phone 404-237-2756. Peachtree Hills Park, at the same address, also has tennis courts with permanent pickleball lines.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
