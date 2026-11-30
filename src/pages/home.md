@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, and Atlanta, GA are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, and Nashville, TN are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -32,6 +32,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [The kitchen rule explained](guides/kitchen-rule/): where the non-volley zone is, when you can stand in it, the momentum rule, serves that touch the kitchen line, and the two-bounce rule, based on the USA Pickleball rules summary.
 - [Pickleball scoring explained](guides/scoring/): side-out scoring, why only the serving team scores, server one and server two, the three-number score call, where to stand on even and odd scores, and rally scoring, based on the USA Pickleball rules summary.
 - [Pickleball serving rules explained](guides/serving-rules/): the volley serve and drop serve, where your feet go, where the serve must land, one serve attempt, and which side to serve from in doubles and singles, based on the USA Pickleball rules summary.
+- [Pickleball line calls explained](guides/line-calls/): a ball on the line is in, a serve on the kitchen line is out, calling the lines on your own side, benefit of the doubt, calling out loud or with a hand signal, what to do when you are not sure, and how refereed matches differ, based on the USA Pickleball rulebook.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}
