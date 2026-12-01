@@ -47,7 +47,7 @@ Other common courtesies: stay off the court and out of the sidelines until it is
 
 The posted sign always wins over habit. If there is no sign, ask the next group how the queue works before you set a paddle down.
 
-For score calling, line calls, and other court manners, see [pickleball etiquette for beginners](/guides/etiquette/).
+For score calling, line calls, and other court manners, see [pickleball etiquette for beginners](/guides/etiquette/). Most open play is doubles. For where to stand on the serve and return, see [pickleball doubles positioning for beginners](/guides/doubles-positioning/).
 
 ## Skill levels, in plain language
 
