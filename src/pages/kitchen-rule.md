@@ -78,6 +78,7 @@ It is a fault if you volley while:
 - Learning the social side? See [pickleball etiquette for beginners](/guides/etiquette/).
 - Not sure how the score works? See [pickleball scoring explained](/guides/scoring/).
 - Learning to serve? See [pickleball serving rules explained](/guides/serving-rules/).
+- Learning soft shots into the kitchen? See [the third shot drop explained for beginners](/guides/third-shot-drop/).
 - Want a coach to check your footwork? See [lessons and clinics](/guides/lessons-and-clinics/).
 - Find a city: browse our [US city list](/cities/).
 

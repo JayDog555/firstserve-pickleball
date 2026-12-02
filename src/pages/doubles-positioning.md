@@ -47,7 +47,7 @@ The non-volley zone, called the kitchen, is the area within 7 feet of the net on
 
 **Common practice for the receiving team:** after you hit the return, walk forward and join your partner at the kitchen line. A deep return gives you more time, because the serving team must let it bounce before they hit it (Rule 10.A.2).
 
-**Common practice for the serving team:** you start back and stay back until the third shot. Many players hit a soft third shot that lands in or near the opponents' kitchen, then move forward together while the opponents deal with a low ball. If the third shot is high, stay back and try again on the fifth shot rather than rushing in.
+**Common practice for the serving team:** you start back and stay back until the third shot. Many players hit a soft third shot that lands in or near the opponents' kitchen, then move forward together while the opponents deal with a low ball. If the third shot is high, stay back and try again on the fifth shot rather than rushing in. See [the third shot drop explained for beginners](/guides/third-shot-drop/).
 
 **Standing at the line, not in it.** You may stand in the kitchen any time you are not volleying (Rule 11.A). It is a fault if you touch the kitchen, including the line, while volleying, or if your momentum carries you into it after a volley (Rules 11.A.1 and 11.A.2). **Common practice:** stand with your toes just behind the line, so a volley never puts you in it. See [the kitchen rule explained](/guides/kitchen-rule/) for the details.
 
@@ -93,6 +93,7 @@ If you are not sure, ask. Before the serve is hit, any player may ask the oppone
 
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - New to the rules? See [pickleball serving rules explained](/guides/serving-rules/) and [pickleball scoring explained](/guides/scoring/).
+- Serving team stuck at the baseline? See [the third shot drop explained for beginners](/guides/third-shot-drop/).
 - Want a coach to drill positioning with you? See [lessons and clinics](/guides/lessons-and-clinics/).
 - Choosing gear? See the [first paddle guide](/guides/first-paddle/).
 - Find a city: browse our [US city list](/cities/).
