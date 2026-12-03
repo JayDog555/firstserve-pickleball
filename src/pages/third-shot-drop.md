@@ -72,7 +72,7 @@ For beginners, the drop is usually the shot to practice first. It is the shot th
 - **If the drop is high,** stay back. The opponents can volley it. Reset and try another soft shot on the fifth shot, rather than rushing in.
 - **Stop just behind the kitchen line.** You may stand in the kitchen when you are not volleying (Rule 11.A), but it is a fault to touch it while volleying or to be carried into it after a volley (Rules 11.A.1 and 11.A.2). See [the kitchen rule explained](/guides/kitchen-rule/).
 
-Once all four players are at the kitchen line, rallies often turn into a soft back-and-forth called dinking. The rulebook does not define dinking either. It is a common name for soft shots that land in the kitchen.
+Once all four players are at the kitchen line, rallies often turn into a soft back-and-forth called dinking. The rulebook does not define dinking either. It is a common name for soft shots that land in the kitchen. See [dinking explained for beginners](/guides/dinking/).
 
 {{FEATURE:aikai}}
 
@@ -103,6 +103,7 @@ Once all four players are at the kitchen line, rallies often turn into a soft ba
 
 - Learning where to stand? See [pickleball doubles positioning for beginners](/guides/doubles-positioning/).
 - Learning the kitchen? See [the kitchen rule explained](/guides/kitchen-rule/).
+- Ready for the soft game at the net? See [dinking explained for beginners](/guides/dinking/).
 - Learning the serve? See [pickleball serving rules explained](/guides/serving-rules/).
 - Want a coach to drill drops with you? See [lessons and clinics](/guides/lessons-and-clinics/).
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).

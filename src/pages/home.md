@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, and Tampa, FL are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, and Orlando, FL are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -35,6 +35,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [Pickleball line calls explained](guides/line-calls/): a ball on the line is in, a serve on the kitchen line is out, calling the lines on your own side, benefit of the doubt, calling out loud or with a hand signal, what to do when you are not sure, and how refereed matches differ, based on the USA Pickleball rulebook.
 - [Pickleball doubles positioning for beginners](guides/doubles-positioning/): where the server, receiver, and both partners usually stand, why one partner starts back and one starts up, how the two-bounce rule shapes it, getting to the kitchen line, moving with your partner, and getting back to the right side for the next serve, with rules cited from the USA Pickleball rulebook.
 - [The third shot drop explained for beginners](guides/third-shot-drop/): what the third shot is, why the two-bounce rule makes a soft drop useful, where to aim, how to hit it, when to drive instead, and how to move up after it, with rules cited from the USA Pickleball rulebook.
+- [Dinking explained for beginners](guides/dinking/): what a dink is, why soft shots into the kitchen work once all four players are at the net, where to aim, how to hit it, how to stay out of the kitchen while you volley, and when to speed the ball up, with rules cited from the USA Pickleball rulebook.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}

@@ -1,0 +1,153 @@
+{
+  "slug": "orlando-fl",
+  "name": "Orlando, FL",
+  "region": "Florida",
+  "intro": "A starter list, verified on City of Orlando pages at orlando.gov and Orange County Parks and Recreation pages at ocfl.net as of December 2, 2026. The county lists free, first come, first served outdoor pickleball at several parks, and weekly indoor pickleball at six recreation centers with a paid gym membership. The city lists pickleball courts at the Orlando Tennis Centre and Dover Shores Neighborhood Center. The city says the East Park pickleball courts are closed for maintenance starting October 1, 2026, so that site is not listed here. Schedules change by season, so check the linked page before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, dinking, and indoor drop-in, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Orlando Tennis Centre (City of Orlando)",
+      "address": "2055 West New Hampshire Street, Orlando, FL 32804",
+      "open_play_times": "No open play schedule is published. The city lists facility hours of Monday to Friday, 8 am to 10 pm, and Saturday and Sunday, 8 am to 5 pm. Members can reserve 1 court per day for up to 2 hours, up to 48 hours ahead.",
+      "beginner_friendly_notes": "The city does not publish skill levels or a beginner session for pickleball here. The city page links to clinic sign-ups. Call the centre at 407.246.4469 to ask what is on offer for new players.",
+      "fees": "Non-members pay a $12 daily fee per player for tennis and pickleball court use. Annual memberships start at $358 for city residents and $420 for non-residents, with lower senior and youth rates. Per the city page.",
+      "source_url": "https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Tennis-Centre",
+      "source_label": "City of Orlando Orlando Tennis Centre page (orlando.gov)",
+      "last_checked": "2026-12-02",
+      "court_info": "Outdoor. 4 pickleball courts lined on two of the six hard courts, per the city page. The city says all 17 tennis courts are lighted.",
+      "lights": true
+    },
+    {
+      "name": "Dover Shores Neighborhood Center (City of Orlando)",
+      "address": "1400 Gaston Foster Road, Orlando, FL 32812",
+      "open_play_times": "No open play schedule is published. The city lists center hours of Monday to Saturday, 9 am to 9 pm, and Sunday, 1 to 6 pm.",
+      "beginner_friendly_notes": "The city does not publish skill levels for these courts. Call the center at 407.246.4451 to ask about pickleball times, then tell players on site that you are new.",
+      "fees": "Not published on the city pages.",
+      "source_url": "https://www.orlando.gov/Parks-the-Environment/Directory/Dover-Shores-Neighborhood-Center",
+      "source_label": "City of Orlando Dover Shores Neighborhood Center page (orlando.gov)",
+      "last_checked": "2026-12-02",
+      "court_info": "6 pickleball courts, per the city's Orlando Tennis Centre page list of other courts. The center page lists a pickleball court as an amenity. Indoor or outdoor and lights are not stated.",
+      "lights": null
+    },
+    {
+      "name": "Barber Park (Orange County)",
+      "address": "3701 Gatlin Ave., Orlando, FL 32812",
+      "open_play_times": "Open play on Mondays and Fridays, 9 am to 12 pm, for ages 18 and older, per the county park page. Check the hockey rink calendar on the park page to confirm availability.",
+      "beginner_friendly_notes": "The county lists open play as first come, first served. Skill levels are not published. Tell players on site that you are new.",
+      "fees": "Free, per the county park page.",
+      "source_url": "https://www.ocfl.net/CultureParks/Parks.aspx?d=2&m=dtlvw",
+      "source_label": "Orange County Parks and Recreation park page (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Outdoor. Pickleball-lined courts on the hockey rink, per the county park page and flier. Court count is not published. Lights are not stated.",
+      "lights": null
+    },
+    {
+      "name": "Downey Park (Orange County)",
+      "address": "10107 Flowers Ave., Orlando, FL 32825",
+      "open_play_times": "No open play schedule is published. The county flier lists open play here as first come, first served. Park hours are 8 am to 8 pm in summer and 8 am to 6 pm in winter, per the county park page.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Not published on the county park page.",
+      "source_url": "https://www.ocfl.net/CultureParks/Parks.aspx?d=14&m=dtlvw",
+      "source_label": "Orange County Parks and Recreation park page (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Outdoor. 8 lighted pickleball courts, per the county park page.",
+      "lights": true
+    },
+    {
+      "name": "Warren Park (Orange County)",
+      "address": "3406 Warren Park Rd., Orlando, FL 32812",
+      "open_play_times": "Free play at all times during park hours when the courts are open, per the county park page. Park hours are 8 am to 8 pm in summer and 8 am to 6 pm in winter.",
+      "beginner_friendly_notes": "The county says to stop by Barber Park first to get the combination for the lock box. Skill levels are not published.",
+      "fees": "Free, per the county park page.",
+      "source_url": "https://www.ocfl.net/CultureParks/Parks.aspx?d=42&m=dtlvw",
+      "source_label": "Orange County Parks and Recreation park page (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Outdoor. Tennis courts with lines for pickleball, per the county park page. Court count and lights are not stated.",
+      "lights": null
+    },
+    {
+      "name": "Wedgefield Park (Orange County)",
+      "address": "20425 Mansfield St., Orlando, FL 32833",
+      "open_play_times": "The county flier lists open play here as first come, first served. No schedule is published.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Not published on the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Court type, court count, and lights are not published on the county flier.",
+      "lights": null
+    },
+    {
+      "name": "Barnett Recreation Center (Orange County)",
+      "address": "4801 W. Colonial Dr., Orlando, FL 32808",
+      "open_play_times": "The county flier lists pickleball on Mondays, 6 to 8 pm. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    },
+    {
+      "name": "South Econ Recreation Center (Orange County)",
+      "address": "3850 S. Econlockhatchee Tr., Orlando, FL 32829",
+      "open_play_times": "The county flier lists pickleball on Tuesdays, 8 to 10:45 am, Wednesdays, 8 to 10 am, Thursdays, 8 to 10:45 am, and Sundays, 1 to 3 pm. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    },
+    {
+      "name": "Meadow Woods Recreation Center (Orange County)",
+      "address": "1751 Rhode Island Woods Cir., Orlando, FL 32824",
+      "open_play_times": "The county flier lists pickleball on Mondays, 8 to 10:45 am, Tuesdays, 8 to 10 am, Wednesdays, 8 to 10:45 am, and Fridays, 8 to 10:45 am. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    },
+    {
+      "name": "Silver Star Recreation Center (Orange County)",
+      "address": "2801 N. Apopka Vineland Rd., Orlando, FL 32818",
+      "open_play_times": "The county flier lists pickleball on Mondays and Wednesdays, 8:30 to 10:30 am. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    },
+    {
+      "name": "Goldenrod Recreation Center (Orange County)",
+      "address": "4863 N. Goldenrod Rd., Winter Park, FL 32792",
+      "open_play_times": "The county flier lists pickleball on Mondays and Fridays, 10:30 am to 1:15 pm, and Sundays, 1 to 3 pm. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    },
+    {
+      "name": "West Orange Recreation Center (Orange County)",
+      "address": "309 S. West Crown Point Rd., Winter Garden, FL 34787",
+      "open_play_times": "The county flier lists pickleball on Tuesdays and Thursdays, 8 to 10:45 am. Check with the center before you go.",
+      "beginner_friendly_notes": "The county does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Included with a paid adult gym membership: $100 a year, $25 for 90 days, or $10 a day. $75 a year for seniors 55 and older and active military. Per the county flier.",
+      "source_url": "https://www.ocfl.net/Portals/0/Library/Culture-Recreation/docs/Pickleball-Locations-CERT.pdf",
+      "source_label": "Orange County Parks and Recreation pickleball locations flier (ocfl.net)",
+      "last_checked": "2026-12-02",
+      "court_info": "Indoor recreation center. Court count is not published on the county flier. Lights do not apply indoors.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
