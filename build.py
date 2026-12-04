@@ -286,6 +286,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/doubles-positioning/", base_path), "Doubles positioning"),
         (href_for("/guides/third-shot-drop/", base_path), "Third shot drop"),
         (href_for("/guides/dinking/", base_path), "Dinking explained"),
+        (href_for("/guides/practice-drills/", base_path), "Practice drills"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -308,7 +309,7 @@ def render_cities_hub(cities: list[dict], rollout: dict, base_path: str) -> str:
         "<h1>Cities across the United States</h1>",
         "<p class='lede'>Beginner pickleball open play near you, anywhere in the US.</p>",
         "<p>We add a city page only after venues are verified on official parks or venue "
-        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, and Orlando, FL are live. Other cities on the rollout "
+        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, and Miami, FL are live. Other cities on the rollout "
         "list are marked coming soon and are not linked until a page exists.</p>",
         "</article>",
     ]
@@ -517,6 +518,7 @@ def write_page(
         "doubles_href": href_for("/guides/doubles-positioning/", base_path),
         "third_shot_href": href_for("/guides/third-shot-drop/", base_path),
         "dinking_href": href_for("/guides/dinking/", base_path),
+        "drills_href": href_for("/guides/practice-drills/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -536,6 +538,7 @@ def write_page(
         "aria_doubles": nav_current(permalink, "/guides/doubles-positioning/"),
         "aria_third_shot": nav_current(permalink, "/guides/third-shot-drop/"),
         "aria_dinking": nav_current(permalink, "/guides/dinking/"),
+        "aria_drills": nav_current(permalink, "/guides/practice-drills/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,
@@ -656,7 +659,7 @@ def main() -> None:
         config,
         permalink="/cities/",
         title="Cities across the United States",
-        meta_description="Find beginner pickleball open play near you, anywhere in the US. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, and Orlando, FL are live, with more cities coming soon.",
+        meta_description="Find beginner pickleball open play near you, anywhere in the US. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, and Miami, FL are live, with more cities coming soon.",
         body=cities_index_body,
         cities=cities,
     )

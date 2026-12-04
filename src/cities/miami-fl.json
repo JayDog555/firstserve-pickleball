@@ -1,0 +1,129 @@
+{
+  "slug": "miami-fl",
+  "name": "Miami, FL",
+  "region": "Florida",
+  "intro": "A starter list, verified on the City of Miami Parks and Recreation pickleball list at miami.gov as of December 3, 2026. The city lists pickleball courts at ten park sites, and the hours differ by park and by day of the week, so check the linked page or call the park before you go. Miami-Dade County Parks also runs pickleball courts in other parts of the county. Those sites are not listed here yet because we could not load the county pages to verify them. New to open play? Start with the national guides linked below, including our guides to finding open play, practice drills, and reading a reservation page, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Bryan Park (City of Miami)",
+      "address": "2301 SW 13th Street, Miami, FL",
+      "open_play_times": "The city lists the pickleball courts as open full days during park hours on Mondays, Wednesdays, Fridays, and Saturdays. Park hours are not listed on the pickleball list.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-533-3501 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Douglas Park (City of Miami)",
+      "address": "2795 SW 37th Ave, Miami, FL",
+      "open_play_times": "The city lists the courts as open to the public on Tuesdays, Thursdays, Fridays, and Sundays, with Community Play Hours on Tuesdays and Thursdays, 5 to 7 pm.",
+      "beginner_friendly_notes": "The city lists Community Play Hours here. Skill levels are not published. Call the park at 305-461-6805 to ask whether new players are welcome during Community Play Hours.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Kirk Munroe Park (City of Miami)",
+      "address": "3101 Florida Ave, Miami, FL",
+      "open_play_times": "The city lists the pickleball courts as open full days during park hours on Tuesdays, Thursdays, and Sundays.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-533-3537 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Gerry Curtis Park (City of Miami)",
+      "address": "1901 NW 24th Ave, Miami, FL",
+      "open_play_times": "The city lists the courts as open during park hours, first come, first served. Park hours are not listed on the pickleball list.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-634-4961 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Jose Marti Park Gym (City of Miami)",
+      "address": "434 SW 3rd Ave, Miami, FL",
+      "open_play_times": "The city lists pickleball hours of Monday to Friday, 10 am to 2 pm, and Saturday and Sunday, 12 to 2 pm.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the gym at 305-960-2945 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Listed by the city as Jose Marti Park Gym. Court count is not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Coral Gate Park (City of Miami)",
+      "address": "1415 SW 32 Ave, Miami, FL",
+      "open_play_times": "The city lists pickleball on Sundays, Tuesdays, and Thursdays, 9 am to sunset.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-960-5130 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Manolo Reyes Park (City of Miami)",
+      "address": "6030 SW 2nd Street, Miami, FL",
+      "open_play_times": "The city lists the courts as open weekly from 7 am to 9 pm.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-960-2980 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "2 dedicated courts, per the city pickleball list. Surface and lights are not stated.",
+      "lights": null
+    },
+    {
+      "name": "Woodside Park (City of Miami)",
+      "address": "3701 SW 1st Ave, Miami, FL",
+      "open_play_times": "No pickleball hours are published on the city pickleball list.",
+      "beginner_friendly_notes": "The city lists only the address and a phone number for this site. Call 305-416-1300 to ask about pickleball times before you go.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Buena Vista Park (City of Miami)",
+      "address": "5250 NW 2nd Ave, Miami, FL",
+      "open_play_times": "The city lists pickleball on Monday to Saturday, 8:30 am to 1:30 pm.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-533-3541 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "Court count, surface, and lights are not published on the city pickleball list.",
+      "lights": null
+    },
+    {
+      "name": "Athalie Range Park (City of Miami)",
+      "address": "525 NW 62nd Street, Miami, FL 33150",
+      "open_play_times": "The city lists pickleball on Mondays, Wednesdays, and Fridays, 8 am to 1 pm and 6 to 9 pm, and Sundays, 9 am to 4 pm.",
+      "beginner_friendly_notes": "The city does not publish skill levels for this site. Arrive a little early, ask players on site how the rotation works, and tell them you are new. Call the park at 305-533-3523 with questions.",
+      "fees": "Not published on the city page.",
+      "source_url": "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation",
+      "source_label": "City of Miami Parks and Recreation pickleball list (miami.gov)",
+      "last_checked": "2026-12-03",
+      "court_info": "1 new pickleball court, built as part of a completed courts renovation, per the city capital improvements project page. Surface and lights are not stated.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}

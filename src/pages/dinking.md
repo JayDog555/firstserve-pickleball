@@ -98,6 +98,7 @@ A paddle with a feel you trust helps on soft shots. The [first paddle guide](/gu
 - Getting to the net? See [the third shot drop explained for beginners](/guides/third-shot-drop/).
 - Learning the kitchen? See [the kitchen rule explained](/guides/kitchen-rule/).
 - Learning where to stand? See [pickleball doubles positioning for beginners](/guides/doubles-positioning/).
+- Want drills to practice dinks alone or with a partner? See [pickleball practice drills for beginners](/guides/practice-drills/).
 - Want a coach to drill dinks with you? See [lessons and clinics](/guides/lessons-and-clinics/).
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).

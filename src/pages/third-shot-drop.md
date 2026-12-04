@@ -105,6 +105,7 @@ Once all four players are at the kitchen line, rallies often turn into a soft ba
 - Learning the kitchen? See [the kitchen rule explained](/guides/kitchen-rule/).
 - Ready for the soft game at the net? See [dinking explained for beginners](/guides/dinking/).
 - Learning the serve? See [pickleball serving rules explained](/guides/serving-rules/).
+- Want drills to practice drops with a partner? See [pickleball practice drills for beginners](/guides/practice-drills/).
 - Want a coach to drill drops with you? See [lessons and clinics](/guides/lessons-and-clinics/).
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Choosing gear? See the [first paddle guide](/guides/first-paddle/).

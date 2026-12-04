@@ -76,7 +76,7 @@ Wear court or tennis shoes and comfortable athletic clothes, and bring water. Br
 
 ## After your first lesson or clinic
 
-Try a beginner or social open play session while the basics are fresh. Our [US city list](/cities/) links to the city pages we have verified so far, and each listing links to the official source for hours and fees.
+Try a beginner or social open play session while the basics are fresh. Between sessions, our [practice drills guide](/guides/practice-drills/) has simple drills you can do alone or with a partner. Our [US city list](/cities/) links to the city pages we have verified so far, and each listing links to the official source for hours and fees.
 
 If you coach or teach beginners, see our [Coach Referral Program](/coaches/).
 
