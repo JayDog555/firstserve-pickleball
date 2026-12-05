@@ -287,6 +287,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/third-shot-drop/", base_path), "Third shot drop"),
         (href_for("/guides/dinking/", base_path), "Dinking explained"),
         (href_for("/guides/practice-drills/", base_path), "Practice drills"),
+        (href_for("/guides/indoor-vs-outdoor-balls/", base_path), "Indoor vs outdoor balls"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -519,6 +520,7 @@ def write_page(
         "third_shot_href": href_for("/guides/third-shot-drop/", base_path),
         "dinking_href": href_for("/guides/dinking/", base_path),
         "drills_href": href_for("/guides/practice-drills/", base_path),
+        "balls_href": href_for("/guides/indoor-vs-outdoor-balls/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -539,6 +541,7 @@ def write_page(
         "aria_third_shot": nav_current(permalink, "/guides/third-shot-drop/"),
         "aria_dinking": nav_current(permalink, "/guides/dinking/"),
         "aria_drills": nav_current(permalink, "/guides/practice-drills/"),
+        "aria_balls": nav_current(permalink, "/guides/indoor-vs-outdoor-balls/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,

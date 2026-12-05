@@ -1,0 +1,45 @@
+{
+  "slug": "naples-fl",
+  "name": "Naples, FL",
+  "region": "Florida",
+  "intro": "A starter list, verified on City of Naples and Collier County Parks pages and the USOP National Pickleball Center's own site as of December 4, 2026. Naples has a city-run open play session at Fleischmann Park and a large county park in East Naples that hosts the US Open Pickleball Championships. Hours and fees differ by venue, and open play at East Naples may be limited on tournament days, so check the linked page or call before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, indoor vs outdoor balls, and reading a reservation page, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Fleischmann Park (City of Naples)",
+      "address": "1600 Fleischmann Blvd, Naples, FL 34102",
+      "open_play_times": "The city's 2026-2027 Recreation Program Guide lists pickleball daily, 8:30 am to 12 pm, and Mondays (3 courts), 4 to 6 pm. Outdoor park hours are 7 am to 10 pm.",
+      "beginner_friendly_notes": "The city program guide describes pickleball here as open to players of all levels and all ages. Call the park at 239-213-3020 with questions.",
+      "fees": "$50 annual players fee or $5 guest fee, per the city's 2026-2027 Recreation Program Guide.",
+      "source_url": "https://www.naplesgov.com/media/185801",
+      "source_label": "City of Naples 2026-2027 Recreation Program Guide (naplesgov.com); park details at naplesgov.com/parksrec/park/fleischmann-park",
+      "last_checked": "2026-12-04",
+      "court_info": "The city park page lists two lighted multipurpose courts (pickleball/basketball). Surface is not stated.",
+      "lights": true
+    },
+    {
+      "name": "USOP National Pickleball Center at East Naples Community Park (Collier County)",
+      "address": "3520 Thomasson Drive, Naples, FL 34112 (park address: 3500 Thomasson Drive)",
+      "open_play_times": "The center lists drop-in open play every day, 6 am to 10 pm, first come, first served, any time there is no facility-wide tournament or event. Players sign a whiteboard at their skill-level court and all four players rotate off after each game.",
+      "beginner_friendly_notes": "Courts are divided by skill level: 2.5, 3.0, 3.5, and 4.0+. The 2.5 to 3.5 courts are self-rated, and the 4.0+ courts require verification. The center offers paddle demos for $5. Open play may be limited or unavailable on tournament days, so call the pro shop at 239-778-9629 before your visit.",
+      "fees": "$10 drop-in fee per visit for non-members, paid at the pro shop. Open play is included with membership.",
+      "source_url": "https://www.usopnationalpickleballcenter.com/open-play",
+      "source_label": "USOP National Pickleball Center open play page; park details at collierparks.com (East Naples Community Park)",
+      "last_checked": "2026-12-04",
+      "court_info": "Collier County Parks lists 59 pickleball courts and 6 pickleball championship courts at East Naples Community Park. The center's FAQ says court lights turn on at 6 am and off at 10 pm.",
+      "lights": true
+    },
+    {
+      "name": "Big Corkscrew Island Regional Park (Collier County)",
+      "address": "810 39th Avenue NE, Naples, FL",
+      "open_play_times": "No open play schedule is published on the county park page.",
+      "beginner_friendly_notes": "The county page lists the courts but not a schedule or skill levels. This park is in northeast Collier County, well inland from central Naples. Contact Collier County Parks to ask about pickleball times before you go.",
+      "fees": "Not published on the county park page.",
+      "source_url": "https://www.collierparks.com/Parks-and-Beaches/Regional-Parks/Big-Corkscrew-Island-Regional-Park",
+      "source_label": "Collier County Parks, Big Corkscrew Island Regional Park (collierparks.com)",
+      "last_checked": "2026-12-04",
+      "court_info": "Six pickleball courts, per the county park page. Surface and lights are not stated.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
