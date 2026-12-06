@@ -1,6 +1,6 @@
 # First Serve Pickleball
 
-A small static directory of beginner-friendly pickleball open play and first-gear advice, for players anywhere in the United States. Owned by Jay Oku. Orange County, CA was the first live city page, followed by Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, and Naples, FL.
+A small static directory of beginner-friendly pickleball open play and first-gear advice, for players anywhere in the United States. Owned by Jay Oku. Orange County, CA was the first live city page, followed by Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, and New York City, NY.
 
 The public site name is set in one place: `src/config.json` (`site_name`). Change it there and rebuild.
 
@@ -41,6 +41,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/dinking.md` | `dist/guides/dinking/index.html` |
 | `src/pages/practice-drills.md` | `dist/guides/practice-drills/index.html` |
 | `src/pages/indoor-vs-outdoor-balls.md` | `dist/guides/indoor-vs-outdoor-balls/index.html` |
+| `src/pages/stacking.md` | `dist/guides/stacking/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -69,6 +70,7 @@ National guides:
 - Dinking explained for beginners (live)
 - Pickleball practice drills for beginners, solo and with a partner (live)
 - Indoor vs outdoor pickleballs explained for beginners (live)
+- Stacking in pickleball explained for beginners (live)
 - Coach Referral Program (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):
@@ -77,7 +79,7 @@ City rollout (only live cities are linked on the site; coming-soon names are pla
 - South Central: Austin, TX (live), Dallas, TX (live), Houston, TX (live)
 - Midwest: Chicago, IL (live)
 - Southeast: Atlanta, GA (live), Nashville, TN (live), Charlotte, NC (live), Tampa, FL (live), Orlando, FL (live), Miami, FL (live), Naples, FL (live)
-- Northeast: New York City, Boston, Philadelphia, Washington, DC
+- Northeast: New York City (live), Boston, Philadelphia, Washington, DC
 
 Edit the rollout in `src/rollout.json`. When you add a matching `src/cities/<slug>.json` file, the hub turns that name into a link automatically.
 

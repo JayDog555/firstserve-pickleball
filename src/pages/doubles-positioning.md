@@ -66,7 +66,7 @@ During a rally, you and your partner can switch sides, cross over, or end up any
 
 If you are not sure, ask. Before the serve is hit, any player may ask the opponents who is the correct server or receiver, or whether players are in the correct positions, and the opponents must answer (Rule 5.C).
 
-**Common practice:** some experienced teams line up so that each player stays on a preferred side after the serve. This is called stacking. It works because of Rule 5.B.4, but it takes practice to track the score. Learn the standard positions first.
+**Common practice:** some experienced teams line up so that each player stays on a preferred side after the serve. This is called stacking. It works because of Rule 5.B.4, but it takes practice to track the score. Learn the standard positions first, then see [stacking in pickleball explained](/guides/stacking/).
 
 {{FEATURE:aikai}}
 
