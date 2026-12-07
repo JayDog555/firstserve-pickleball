@@ -1,0 +1,117 @@
+{
+  "slug": "boston-ma",
+  "name": "Boston, MA",
+  "region": "Massachusetts",
+  "intro": "A starter list for Boston proper, verified on boston.gov pages run by Boston Parks and Recreation and Boston Centers for Youth and Families (BCYF), and on one venue's own website, as of December 6, 2026. The Boston Parks and Recreation park directory lists pickleball at English High School Athletic Fields in Jamaica Plain and Moakley Park in South Boston. The city's accessible park features page also lists a pickleball court at five more playgrounds in Dorchester, Mattapan, and Roxbury. Neither page publishes pickleball hours, open play times, or fees. A January 2025 inventory of City of Boston tennis and pickleball courts, posted on boston.gov with Franklin Park tennis meeting notes, also lists pickleball lines at Billings Field, Boston Common, Cassidy Playground, DeFilippo Playground, Dorchester Park, Fallon Field, Malcolm X Park, Orchard Park, Peters Park, Ramsay Park, South Street Mall and Courts, and Walker Playground. That inventory says many of those courts use a tennis net or ask you to bring your own net. Check the linked page before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, return of serve, and reading a reservation page, or browse all US cities.",
+  "venues": [
+    {
+      "name": "English High School Athletic Fields (Jamaica Plain, Boston Parks)",
+      "address": "20 Williams Street, Jamaica Plain, MA 02130. The city's accessible park features page also lists 37 Williams Street.",
+      "open_play_times": "Pickleball hours and open play times are not published on the Boston Parks and Recreation park directory.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists a drinking fountain and athletic seating here.",
+      "fees": "Not published on the Boston Parks and Recreation park directory.",
+      "source_url": "https://www.boston.gov/departments/parks-and-recreation/playgrounds-and-parks-boston",
+      "source_label": "Boston Parks and Recreation park directory (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The park directory lists pickleball and tennis here. A January 2025 city court inventory posted on boston.gov lists 4 standalone pickleball courts at this park. Surface is not published.",
+      "lights": null
+    },
+    {
+      "name": "Moakley Park (South Boston, Boston Parks)",
+      "address": "1005 Columbia Road, South Boston, MA",
+      "open_play_times": "Pickleball hours and open play times are not published on the Boston Parks and Recreation park directory.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The park directory lists a restroom, drinking fountain, parking lot, and shade structure at this park.",
+      "fees": "Not published on the Boston Parks and Recreation park directory.",
+      "source_url": "https://www.boston.gov/departments/parks-and-recreation/playgrounds-and-parks-boston",
+      "source_label": "Boston Parks and Recreation park directory (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The park directory lists pickleball and tennis here. A January 2025 city court inventory posted on boston.gov lists 2 standalone pickleball courts at this park. Surface is not published.",
+      "lights": null
+    },
+    {
+      "name": "Byrne Playground (Dorchester, Boston Parks)",
+      "address": "23 Everett Street, Dorchester, MA",
+      "open_play_times": "Pickleball hours and open play times are not published on the city's accessible park features page.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists benches with wheelchair spaces and water fountains with wheelchair access here.",
+      "fees": "Not published on the city's accessible park features page.",
+      "source_url": "https://www.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks",
+      "source_label": "Accessible and sensory-friendly features at Boston parks (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The city lists a pickleball court, a tennis court, and a multi-purpose sport court here. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Ripley Playground (Dorchester, Boston Parks)",
+      "address": "25 Ripley Road, Dorchester, MA",
+      "open_play_times": "Pickleball hours and open play times are not published on the city's accessible park features page.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists benches with wheelchair spaces and water fountains with wheelchair access here.",
+      "fees": "Not published on the city's accessible park features page.",
+      "source_url": "https://www.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks",
+      "source_label": "Accessible and sensory-friendly features at Boston parks (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The city lists a pickleball court, a tennis court, and a basketball court here. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Hunt Playground (Mattapan, Boston Parks)",
+      "address": "40 Almont Street, Mattapan, MA",
+      "open_play_times": "Pickleball hours and open play times are not published on the city's accessible park features page.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists benches along pathways, tables with wheelchair spaces, and water fountains with wheelchair access here.",
+      "fees": "Not published on the city's accessible park features page.",
+      "source_url": "https://www.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks",
+      "source_label": "Accessible and sensory-friendly features at Boston parks (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The city lists a pickleball court and tennis courts here. Pickleball court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Walsh Playground (listed under Mattapan, Boston Parks)",
+      "address": "56 Pleasant Hill Avenue, Boston, MA 02124 (the city's listed address for the playground and courts). The ball fields are listed at 1008 Washington Street.",
+      "open_play_times": "Pickleball hours and open play times are not published on the city's accessible park features page.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists a drinking fountain, benches along pathways, and stair-free access at all levels here.",
+      "fees": "Not published on the city's accessible park features page.",
+      "source_url": "https://www.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks",
+      "source_label": "Accessible and sensory-friendly features at Boston parks (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The city lists a pickleball court and a tennis court here. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Winthrop Playground (Roxbury, Boston Parks)",
+      "address": "21 Danube Street, Roxbury, MA",
+      "open_play_times": "Pickleball hours and open play times are not published on the city's accessible park features page.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The city lists a drinking fountain and a loop path here.",
+      "fees": "Not published on the city's accessible park features page.",
+      "source_url": "https://www.boston.gov/departments/disabilities-commission/accessible-and-sensory-friendly-features-boston-parks",
+      "source_label": "Accessible and sensory-friendly features at Boston parks (boston.gov)",
+      "last_checked": "2026-12-06",
+      "court_info": "The city lists a pickleball court, a tennis court, and a basketball court here. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "BCYF Roslindale Community Center (Roslindale, indoor)",
+      "address": "6 Cummins Highway, Roslindale, MA 02131",
+      "open_play_times": "The BCYF Summer 2026 program guide listed Roslindale Morning Adult Pickleball on Monday, Wednesday, and Friday, 8:30 AM to 11:30 AM, June 1 to September 1. A current winter pickleball schedule is not published on the BCYF Roslindale page on boston.gov. That page lists building hours of Monday through Friday, 8 a.m. to 9 p.m.",
+      "beginner_friendly_notes": "The summer guide described the program as social and competitive games, open to adults of all experience levels, ages 18 to 90. Ask the center whether a session is running this season.",
+      "fees": "The summer guide listed the program fee as $0. The BCYF Roslindale page says BCYF does not currently charge a fee to join its centers, but you must create an account in its program registration system to attend.",
+      "source_url": "https://www.boston.gov/sites/default/files/file/2026/05/BCYFSummerGuide2026_FinalV2.pdf",
+      "source_label": "BCYF Summer 2026 program guide (boston.gov PDF), with the BCYF Roslindale page on boston.gov",
+      "last_checked": "2026-12-06",
+      "court_info": "The center lists a gymnasium. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "PKL Boston (South Boston, indoor, private)",
+      "address": "64 C Street, Boston, MA 02127",
+      "open_play_times": "PKL lists court hours as Monday 4pm to 9pm; Tuesday and Wednesday 8am to 11am and 4pm to 9pm; Thursday and Friday 7am to 10pm; Saturday 8am to 10pm; Sunday 8am to 8:30pm. Courts are booked through the venue's Book A Court link.",
+      "beginner_friendly_notes": "PKL lists clinics, leagues by playing level, and memberships, and says each court comes with paddles and balls. It also lists a restaurant and bar on site.",
+      "fees": "Court prices are not published on the pages we checked. See the venue's booking page.",
+      "source_url": "https://playpkl.com/layout/",
+      "source_label": "PKL Boston website (court layout and hours)",
+      "last_checked": "2026-12-06",
+      "court_info": "PKL says it has 5 pickleball courts, each with a seating area for 8 to 10 people.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
