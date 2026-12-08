@@ -1,0 +1,93 @@
+{
+  "slug": "philadelphia-pa",
+  "name": "Philadelphia, PA",
+  "region": "Pennsylvania",
+  "intro": "A starter list for Philadelphia, verified on the Philadelphia Parks & Recreation Finder and other phila.gov pages, and on two parks' own websites, as of December 7, 2026. The Finder's location descriptions list pickleball courts at Seger Park, FDR Park, Water Tower Recreation Center, and Lonnie Cohen Recreation Center. FDR Park's website lists 4 pickleball courts, and Seger Park's website says its courts moved to first come, first served play with a one-hour limit on April 1, 2026. The Finder also lists pickleball programs at several recreation centers. Most of those listings do not show a current schedule. The exceptions on this page are a Wednesday senior program at Mayfair and published court hours at Water Tower, so call the center before you go. Court counts, surfaces, and lights are not published for most sites. Search \"pickleball\" in the Finder to see other rec centers with programs. New to open play? Start with the national guides linked below, including our guides to finding open play, court dimensions and lines, and reading a reservation page, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Seger Park (Charles T. Mitchell, Jr. Park and Seger Recreation Center, Center City)",
+      "address": "1020 Lombard Street, Philadelphia, PA 19147. The city's Parks & Rec Finder lists 1000-42 Lombard St.",
+      "open_play_times": "The park's website says Philadelphia Parks & Recreation moved the Seger courts to an open court system on April 1, 2026: no reservations are accepted or honored, and players are asked to use the courts for a maximum of one hour. Pickleball court hours are not published.",
+      "beginner_friendly_notes": "The site's Pickleball Meetup section, written for the 2022 season, says organized games ran Sunday, Wednesday, and Saturday from April to October, that beginners were welcome on Saturday, and that there was no room for beginner play or instruction on Wednesday and Sunday. A current Meetup schedule is not published on the park's website. Restrooms and a drinking fountain are inside the recreation center, per the site.",
+      "fees": "Not published on the park's website.",
+      "source_url": "https://segerpark.org/",
+      "source_label": "Seger Park website (Seger Park Advisory Council)",
+      "last_checked": "2026-12-07",
+      "court_info": "The park's timeline says pickleball expanded to four courts with painted lines between 2017 and 2019, and the site refers to shared tennis and pickleball courts. The city's Parks & Rec Finder also lists pickleball courts here. Surface is not published.",
+      "lights": null
+    },
+    {
+      "name": "FDR Park (Franklin Delano Roosevelt Park, South Philadelphia)",
+      "address": "1500 Pattison Avenue, Philadelphia, PA 19145",
+      "open_play_times": "Pickleball hours and open play times are not published. The park's website lists park hours of 6 AM to 9 PM from April through October and 6 AM to 6 PM from November through March, and says the gates are closed to car traffic outside those times.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early, ask players on site how the rotation works, and tell them you are new. The park's website lists 900 parking spaces.",
+      "fees": "Not published on the park's website.",
+      "source_url": "https://fdrparkphilly.org/recreation",
+      "source_label": "Recreation page, Friends of FDR Park (fdrparkphilly.org)",
+      "last_checked": "2026-12-07",
+      "court_info": "4 pickleball courts, per the park's website, which also lists 15 tennis courts. Surface is not published.",
+      "lights": null
+    },
+    {
+      "name": "Water Tower Recreation Center (Chestnut Hill)",
+      "address": "209-99 E. Hartwell Lane, Philadelphia, PA 19118 (the city's listed address)",
+      "open_play_times": "The city's Pickleball program listing says courts are first come, first served and open to the public, with court hours of Monday to Friday 1 PM to 8 PM, Saturday 9 AM to 5 PM, and closed Sunday. The listing does not show season dates, so confirm before you go.",
+      "beginner_friendly_notes": "Skill levels are not published. The listing gives ages 7 to 99. The center's phone number on the listing is 215-685-9296.",
+      "fees": "$0.00, per the city's program listing.",
+      "source_url": "https://www.phila.gov/parks-rec-finder/#/program/63334a3b004b3100229103f8",
+      "source_label": "Philadelphia Parks & Recreation Finder (phila.gov)",
+      "last_checked": "2026-12-07",
+      "court_info": "The Finder's location description lists pickleball and tennis courts at this site. A July 2017 Parks & Recreation newsletter on phila.gov said new pickleball courts had recently debuted here. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Lonnie Cohen Recreation Center (Roxborough)",
+      "address": "201 Fountain St., Philadelphia, PA 19128",
+      "open_play_times": "Pickleball hours are not published. The Finder also lists a Hillside Pickleball program here, described as pickup pickleball games in the gym, without a current schedule.",
+      "beginner_friendly_notes": "Skill levels are not published. The Hillside Pickleball listing gives ages 18 to 100. Call the center at 215-685-2595, the number on the Finder, to ask when pickup games run.",
+      "fees": "The Hillside Pickleball listing shows $0.00. Fees for the outdoor courts are not published.",
+      "source_url": "https://www.phila.gov/parks-rec-finder/#/location/lonnie-cohen-recreation-center/56a8f84a7a8cee5e3a25afbd",
+      "source_label": "Philadelphia Parks & Recreation Finder (phila.gov)",
+      "last_checked": "2026-12-07",
+      "court_info": "The Finder's location description lists pickleball and basketball courts, and a gymnasium in the building. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Mayfair Recreation Center (Northeast Philadelphia, seniors)",
+      "address": "2901 Princeton Ave., Philadelphia, PA 19135",
+      "open_play_times": "Senior Pickleball: Wednesdays, 9:30 AM to 12:00 PM, from September 2, 2026 to June 16, 2027, per the city's program listing. The Finder also lists an Open Pickleball program here without a current schedule.",
+      "beginner_friendly_notes": "The Senior Pickleball listing gives ages 60 to 99. Skill levels are not published. The center's phone number on the listing is 215-683-1994.",
+      "fees": "Senior Pickleball: $0.00 per day, per the city's listing. The Open Pickleball listing shows $5.00 per day, ages 14 to 99.",
+      "source_url": "https://www.phila.gov/parks-rec-finder/#/program/66e1936143f8cc02d3779686",
+      "source_label": "Philadelphia Parks & Recreation Finder (phila.gov)",
+      "last_checked": "2026-12-07",
+      "court_info": "Court count, surface, and whether play is indoors or outdoors are not published on the program listing.",
+      "lights": null
+    },
+    {
+      "name": "Eastwick Regional Playground (Southwest Philadelphia)",
+      "address": "80th & Mars Place, Philadelphia, PA 19153",
+      "open_play_times": "The Finder lists a Beginner Pickleball program here, described as free adult community pickleball, without a current schedule. Call to confirm days and times.",
+      "beginner_friendly_notes": "The program is labeled for beginners and says \"Let's learn together!\" It gives ages 18 to 100. The center's phone number on the listing is 215-685-4193. The Finder also lists a separate paid Intermediate Pickleball program here.",
+      "fees": "Beginner Pickleball: $0.00, per the city's listing.",
+      "source_url": "https://www.phila.gov/parks-rec-finder/#/program/66230967a03f2200260c0f95",
+      "source_label": "Philadelphia Parks & Recreation Finder (phila.gov)",
+      "last_checked": "2026-12-07",
+      "court_info": "A June 2023 phila.gov post about Eastwick Community Day mentioned new pickleball courts at the recreation center. Court count and surface are not published.",
+      "lights": null
+    },
+    {
+      "name": "Fishtown Recreation Center (Fishtown)",
+      "address": "1202-32 E Montgomery Ave., Philadelphia, PA 19125 (the address on the Parks & Rec Finder)",
+      "open_play_times": "The Finder lists an Open Pickleball program here, described as pickleball matches for any skill level with multiple courts set up in the rink and track, without a current schedule. Call to confirm days and times.",
+      "beginner_friendly_notes": "The listing says any skill level and gives ages 10 to 99. The center's phone number on the listing is 215-685-9885. The Finder also lists a free Youth Pickleball Instruction program here for ages 6 to 12.",
+      "fees": "Open Pickleball: $40.00 per season, per the city's listing.",
+      "source_url": "https://www.phila.gov/parks-rec-finder/#/program/63d31eb085f0d0001201c602",
+      "source_label": "Philadelphia Parks & Recreation Finder (phila.gov)",
+      "last_checked": "2026-12-07",
+      "court_info": "Courts are set up in the rink and track, per the listing. A City of Philadelphia Rebuild project page for Fishtown Recreation Center says the hockey rink received fresh line striping for hockey, futsal, and pickleball, though that page lists a different street address. Court count and surface are not published.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
