@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, and Philadelphia, PA are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -41,6 +41,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [Stacking in pickleball explained for beginners](guides/stacking/): what stacking is, why the rules allow it, how a serving team and a receiving team stack, how to track the score and the starting server, what happens when someone ends up in the wrong spot, and how to ask your partner about it in open play, with rules cited from the USA Pickleball rulebook.
 - [Return of serve in pickleball explained for beginners](guides/return-of-serve/): why the serve must bounce, who returns it, where to stand, calling the serve in or out, where to aim, how to move up to the kitchen line, and common receiving faults, with rules cited from the USA Pickleball rulebook.
 - [Pickleball court dimensions and lines explained for beginners](guides/court-dimensions/): court size, the name of every line, kitchen depth, net height at the sidelines and center, service courts, where the server stands, and how shared tennis courts work, with specs cited from the USA Pickleball rulebook.
+- [Pickleball faults explained for beginners](guides/faults/): what a fault is, what it costs under standard and rally scoring, service faults, two-bounce and out-of-bounds faults, kitchen and net faults, who can call a fault on an opponent, and how faults differ from replays, with rules cited from the USA Pickleball rulebook.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}

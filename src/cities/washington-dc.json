@@ -1,0 +1,93 @@
+{
+  "slug": "washington-dc",
+  "name": "Washington, DC",
+  "region": "District of Columbia",
+  "intro": "A starter list for Washington, DC, verified on the DC Department of Parks and Recreation (DPR) pickleball page, dpr.dc.gov/pickleball, as of December 8, 2026. The location table on that page lists DPR pickleball sites by ward, with indoor or outdoor courts, whether pickleball nets are provided, where the outdoor court is, and how many indoor courts are lined in the gym. DPR says its outdoor tennis courts marked with pickleball lines can be played on a first-come, first-served basis, that pickleball is not allowed on spaces without pickleball lines, and that walk-up pickleball play is not permitted on basketball courts except during the times listed on that page. DPR also notes that some locations have lines and nets and some require players to bring their own net. DPR's Spring 2026 construction update on the same page listed King Greenleaf, Brentwood Hamilton, and Newark as sites in its initial pickleball court investment, with completion scheduled for summer 2026. The table row for Newark still describes its outdoor court as tennis court #1, and Brentwood Hamilton is not in the table we checked. The DPR page does not publish pickleball hours, fees, or lights for these sites, so call the facility before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, faults, and court dimensions and lines, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Turkey Thicket Recreation Center (Brookland, Ward 5)",
+      "address": "1100 Michigan Avenue NE, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table lists nets as provided for 4 of the outdoor courts and not provided for 12. Arrive a little early, ask players on site how the rotation works, and tell them you are new.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Indoor and outdoor courts, per the DPR pickleball table. Outdoors: 4 dedicated pickleball courts and 12 pickleball courts on tennis courts. Indoors: 3 courts lined in the gym.",
+      "lights": null
+    },
+    {
+      "name": "King-Greenleaf Recreation Center (Southwest, Ward 6)",
+      "address": "201 N Street SW, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page. DPR's Spring 2026 construction update said King Greenleaf had completed milling and overlay and was curing for upcoming striping, with completion scheduled for summer 2026.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table says pickleball nets are provided here.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Indoor and outdoor courts, per the DPR pickleball table. Outdoors: dedicated pickleball courts. Indoors: 3 courts lined in the gym. Outdoor court count is not published.",
+      "lights": null
+    },
+    {
+      "name": "Takoma (Takoma, Ward 4)",
+      "address": "300 Van Buren Street NW, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table says pickleball nets are provided here.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Outdoor courts, per the DPR pickleball table, described as dedicated pickleball courts. Court count is not published.",
+      "lights": null
+    },
+    {
+      "name": "Jefferson (Southwest, Ward 6)",
+      "address": "801 7th Street SW, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table says pickleball nets are provided here.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Outdoor courts, per the DPR pickleball table, described as dedicated pickleball courts. Court count is not published.",
+      "lights": null
+    },
+    {
+      "name": "Southeast Tennis and Learning Center (Congress Heights, Ward 8)",
+      "address": "701 Mississippi Avenue SE, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table leaves the nets column blank for this site, so whether nets are provided is not published. The DC Department of General Services project page for the Southeast Tennis and Learning Center expansion (dgs.dc.gov/page/southeast-tennis-and-learning-center-setlc-project) describes a new site to the south that will include 4 additional pickleball courts, and says the existing clay-tech tennis court will be remodeled for 2 new pickleball courts. That page lists the project status as construction, with an end date of winter 2026, and does not say whether those courts are open.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Outdoor courts, per the DPR pickleball table, described as dedicated pickleball courts. Court count is not published.",
+      "lights": null
+    },
+    {
+      "name": "Chevy Chase Community Center (Chevy Chase, Ward 3)",
+      "address": "5601 Connecticut Avenue NW, Washington, DC",
+      "open_play_times": "The DPR pickleball table lists designated outdoor times: Monday to Friday 6 to 9 am, Tuesdays and Thursdays 5 pm to sunset, and Saturday and Sunday 6 am to noon. Indoor pickleball hours are not published.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table says pickleball nets are not provided here, so bring a net if you plan to play on the outdoor blacktop. DPR says walk-up pickleball play is not permitted on basketball courts except during the times listed on its pickleball page.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Indoor and outdoor courts, per the DPR pickleball table. Outdoors: blacktop by hitting wall. Indoors: 1 court lined in the gym.",
+      "lights": null
+    },
+    {
+      "name": "Palisades Recreation Center (Palisades, Ward 3)",
+      "address": "5200 Sherier Place NW, Washington, DC",
+      "open_play_times": "Pickleball hours and open play times are not published on the DPR pickleball page.",
+      "beginner_friendly_notes": "Skill levels are not published. The DPR table says pickleball nets are not provided here. The outdoor courts include basketball courts, and DPR says walk-up pickleball play is not permitted on basketball courts except during the times listed on its pickleball page.",
+      "fees": "Not published on the DPR pickleball page.",
+      "source_url": "https://dpr.dc.gov/pickleball",
+      "source_label": "Pickleball page, DC Department of Parks and Recreation (dpr.dc.gov)",
+      "last_checked": "2026-12-08",
+      "court_info": "Indoor and outdoor courts, per the DPR pickleball table. Outdoors: tennis courts 1 to 3 and basketball courts. Indoors: 2 courts lined in the gym.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
