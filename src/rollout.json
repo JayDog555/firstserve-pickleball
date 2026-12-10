@@ -109,6 +109,15 @@
               "slug": "chicago-il"
             }
           ]
+        },
+        {
+          "state": "Minnesota",
+          "cities": [
+            {
+              "name": "Minneapolis",
+              "slug": "minneapolis-mn"
+            }
+          ]
         }
       ]
     },

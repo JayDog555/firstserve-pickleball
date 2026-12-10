@@ -292,6 +292,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/return-of-serve/", base_path), "Return of serve"),
         (href_for("/guides/court-dimensions/", base_path), "Court dimensions and lines"),
         (href_for("/guides/faults/", base_path), "Faults explained"),
+        (href_for("/guides/singles/", base_path), "Singles rules"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -529,6 +530,7 @@ def write_page(
         "return_href": href_for("/guides/return-of-serve/", base_path),
         "court_href": href_for("/guides/court-dimensions/", base_path),
         "faults_href": href_for("/guides/faults/", base_path),
+        "singles_href": href_for("/guides/singles/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -554,6 +556,7 @@ def write_page(
         "aria_return": nav_current(permalink, "/guides/return-of-serve/"),
         "aria_court": nav_current(permalink, "/guides/court-dimensions/"),
         "aria_faults": nav_current(permalink, "/guides/faults/"),
+        "aria_singles": nav_current(permalink, "/guides/singles/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,

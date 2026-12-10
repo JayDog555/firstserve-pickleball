@@ -1,0 +1,45 @@
+{
+  "slug": "minneapolis-mn",
+  "name": "Minneapolis, MN",
+  "region": "Minnesota",
+  "intro": "A starter list for Minneapolis, verified on the Minneapolis Park and Recreation Board (MPRB) pickleball page and on each park's own MPRB page as of December 9, 2026. MPRB lists three parks with dedicated pickleball courts: Dickman Park, Lake Nokomis Park next to Lake Nokomis Community Center, and Loring Park. The same page lists pickleball striping on tennis courts at Bloomington Avenue S and 50th Street E, Bohanon, Folwell, Kenny, Lake Nokomis, Lyndale Farmstead, Matthews, Pearl, Pershing Field, Painter, and Windom NE parks, and striping on other surfaces at Fuller, Holmes, Lynnhurst, and McRae parks, where MPRB says players need to bring their own net or borrow one from the local recreation center. For indoor play, MPRB says some recreation centers offer pickleball leagues or drop-in play in their gyms at designated times, and points players to its activity registration site (minneapolisparks.org/activities__events/sports/pickleball). MPRB does not publish open play times, fees, or lights for the outdoor courts listed here, so check with the recreation center before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, indoor drop-in, and singles rules, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Lake Nokomis Park pickleball courts (next to Lake Nokomis Community Center)",
+      "address": "2401 E Minnehaha Parkway, Minneapolis, MN 55417 (community center address)",
+      "open_play_times": "Open play times are not published. The park page lists park hours as 6 am to midnight in developed areas and 6 am to 10 pm in undeveloped areas. Lake Nokomis Community Center phone: 612-370-4923.",
+      "beginner_friendly_notes": "Skill levels are not published. Call the community center to ask about drop-in times or leagues, arrive a little early, and tell players on site that you are new.",
+      "fees": "Not published on the MPRB website.",
+      "source_url": "https://www.minneapolisparks.org/parks__destinations/parks__lakes/lake_nokomis_park/",
+      "source_label": "Lake Nokomis Park page, Minneapolis Park and Recreation Board",
+      "last_checked": "2026-12-09",
+      "court_info": "Dedicated outdoor pickleball courts. The Lake Nokomis Park page says six new pickleball courts opened in 2023 next to the community center and were the first outdoor dedicated pickleball courts in the Minneapolis park system. The MPRB pickleball page also lists pickleball striping on tennis courts at Lake Nokomis Park.",
+      "lights": null
+    },
+    {
+      "name": "Loring Park pickleball court",
+      "address": "1382 Willow St., Minneapolis, MN 55403",
+      "open_play_times": "Open play times are not published. The park page lists park hours as 6 am to midnight. Loring Recreation Center phone: 612-370-4929.",
+      "beginner_friendly_notes": "Skill levels are not published. Ask players on site how the rotation works.",
+      "fees": "Not published on the MPRB website.",
+      "source_url": "https://www.minneapolisparks.org/parks__destinations/parks__lakes/loring_park/",
+      "source_label": "Loring Park page, Minneapolis Park and Recreation Board",
+      "last_checked": "2026-12-09",
+      "court_info": "Dedicated outdoor pickleball court, per the MPRB pickleball page. Court count is not published on the park page.",
+      "lights": null
+    },
+    {
+      "name": "Dickman Park pickleball court (Northeast)",
+      "address": "614 Second St. NE, Minneapolis, MN 55413",
+      "open_play_times": "Open play times are not published. The park page lists park hours as 6 am to midnight. MPRB general phone: 612-230-6400.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the MPRB website.",
+      "source_url": "https://www.minneapolisparks.org/parks__destinations/parks__lakes/dickman_park/",
+      "source_label": "Dickman Park page, Minneapolis Park and Recreation Board",
+      "last_checked": "2026-12-09",
+      "court_info": "Dedicated outdoor pickleball court, per the MPRB pickleball page. The park page says Dickman Park features a pickleball court, basketball court, and community garden.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
