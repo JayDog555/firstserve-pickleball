@@ -128,4 +128,12 @@ Not sure where you fit? Our [ratings and skill levels guide](/guides/ratings-and
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Return of serve](/guides/return-of-serve/): Where the receiving side starts, which matters when teams stack.
+- [Singles rules](/guides/singles/): How singles differs from the doubles game.
+- [Practice drills](/guides/practice-drills/): Partner drills to practice moving together.
+- [Faults explained](/guides/faults/): What ends a rally in doubles.
+- Find open play near you: browse the [US city list](/cities/), including [New York City, NY](/cities/new-york-city-ny/), [Washington, DC](/cities/washington-dc/), [Boston, MA](/cities/boston-ma/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.

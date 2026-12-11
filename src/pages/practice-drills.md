@@ -134,4 +134,12 @@ A paddle you are comfortable with makes drills easier to repeat. The [first padd
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Return of serve](/guides/return-of-serve/): Tips on the shot that starts most rallies for the receiving side.
+- [Indoor vs outdoor balls](/guides/indoor-vs-outdoor-balls/): Pick the right ball for your practice court.
+- [Stacking explained](/guides/stacking/): A doubles tactic worth practicing once the basics feel steady.
+- [Singles rules](/guides/singles/): A format some players use for one-on-one practice.
+- Find open play near you: browse the [US city list](/cities/), including [New York City, NY](/cities/new-york-city-ny/), [Philadelphia, PA](/cities/philadelphia-pa/), [Naples, FL](/cities/naples-fl/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.

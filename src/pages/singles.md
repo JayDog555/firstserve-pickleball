@@ -74,3 +74,11 @@ Mini-singles is a half-court variation of singles played on a standard court (Ru
 {{FEATURE:aikai}}
 
 Rules can change between rulebook editions. If something here does not match the current [USA Pickleball rulebook](https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf), the rulebook wins.
+
+## Related guides and city pages
+
+- [Court dimensions and lines](/guides/court-dimensions/): The court size and lines used in singles.
+- [Faults explained](/guides/faults/): What counts as a fault in singles and doubles.
+- [Practice drills](/guides/practice-drills/): Drills, including mini-singles, to build singles skills.
+- [Stacking explained](/guides/stacking/): A doubles-only tactic, for comparison.
+- Find open play near you: browse the [US city list](/cities/), including [Minneapolis, MN](/cities/minneapolis-mn/), [Boston, MA](/cities/boston-ma/), [Miami, FL](/cities/miami-fl/).

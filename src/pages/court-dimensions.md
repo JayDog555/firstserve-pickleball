@@ -119,4 +119,12 @@ The rulebook describes a standard pickleball court. It does not cover how a park
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Faults explained](/guides/faults/): How the lines and the kitchen affect what counts as a fault.
+- [Singles rules](/guides/singles/): Singles uses the same court, with different serving positions.
+- [Indoor vs outdoor balls](/guides/indoor-vs-outdoor-balls/): Which ball suits the court surface you play on.
+- [Return of serve](/guides/return-of-serve/): Where the return should land.
+- Find open play near you: browse the [US city list](/cities/), including [Boston, MA](/cities/boston-ma/), [Washington, DC](/cities/washington-dc/), [Naples, FL](/cities/naples-fl/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.

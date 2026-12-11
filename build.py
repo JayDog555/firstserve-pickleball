@@ -355,6 +355,59 @@ def render_cities_hub(cities: list[dict], rollout: dict, base_path: str) -> str:
     return "\n".join(parts)
 
 
+BEGINNER_GUIDES = [
+    ("/guides/indoor-vs-outdoor-balls/", "Indoor vs outdoor balls", "Which ball to bring, and how the two types differ."),
+    ("/guides/practice-drills/", "Practice drills", "Solo and partner drills for beginners."),
+    ("/guides/stacking/", "Stacking explained", "What stacking is in doubles and how players use it."),
+    ("/guides/return-of-serve/", "Return of serve", "How to return the serve and what happens next."),
+    ("/guides/court-dimensions/", "Court dimensions and lines", "Court size, the lines, and what each zone is for."),
+    ("/guides/faults/", "Faults explained", "What counts as a fault and how faults are called."),
+    ("/guides/singles/", "Singles rules", "How singles scoring and serving differ from doubles."),
+]
+
+FEATURED_CITY_PAGES = [
+    ("miami-fl", "Miami, FL"),
+    ("naples-fl", "Naples, FL"),
+    ("new-york-city-ny", "New York City, NY"),
+    ("boston-ma", "Boston, MA"),
+    ("philadelphia-pa", "Philadelphia, PA"),
+    ("washington-dc", "Washington, DC"),
+    ("minneapolis-mn", "Minneapolis, MN"),
+]
+
+
+def city_start_here_html(city: dict, config: dict) -> str:
+    """Beginner guide list and links to other featured city pages, shown at the end of a city page."""
+    base_path = site_base_path(config)
+    parts = [
+        "<section class='prose start-here' aria-labelledby='start-here'>",
+        "<h2 id='start-here'>New to pickleball? Start here</h2>",
+        "<p>These beginner guides explain the basics, so your first open play session feels familiar.</p>",
+        "<ul>",
+    ]
+    for path, label, note in BEGINNER_GUIDES:
+        href = href_for(path, base_path)
+        parts.append(
+            f"<li><a href='{escape(href, quote=True)}'>{escape(label)}</a>: {escape(note)}</li>"
+        )
+    parts.append("</ul>")
+    others = [
+        (slug, name) for slug, name in FEATURED_CITY_PAGES if slug != city.get("slug")
+    ]
+    if others:
+        links = ", ".join(
+            f"<a href='{escape(href_for('/cities/' + slug + '/', base_path), quote=True)}'>{escape(name)}</a>"
+            for slug, name in others
+        )
+        parts.append(f"<h3>More city pages</h3>")
+        parts.append(
+            f"<p>{links}. See every city on our "
+            f"<a href='{escape(href_for('/cities/', base_path), quote=True)}'>US city list</a>.</p>"
+        )
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
 def render_city_page(city: dict, config: dict) -> str:
     venues = [v for v in city.get("venues", []) if v.get("name")]
     parts = [
@@ -379,6 +432,7 @@ def render_city_page(city: dict, config: dict) -> str:
             "city or county parks page, or the venue's own website. Check back "
             "soon, or see the README for how to add a verified listing.</p></div>"
         )
+        parts.append(city_start_here_html(city, config))
         return "\n".join(parts)
 
     parts.append("<div class='notice'><p>Always confirm hours, fees, and reserved-court rules on the official source link. Last checked dates are on each card.</p></div>")
@@ -422,6 +476,7 @@ def render_city_page(city: dict, config: dict) -> str:
         block.append("\n".join(rows))
         block.append("</dl></article>")
         parts.append("\n".join(block))
+    parts.append(city_start_here_html(city, config))
     return "\n".join(parts)
 
 

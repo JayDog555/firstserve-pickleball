@@ -97,4 +97,11 @@ Balls and paddles work together. The [first paddle guide](/guides/first-paddle/)
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Pickleball practice drills for beginners](/guides/practice-drills/): Drills to work on once you have the right balls.
+- [Court dimensions and lines](/guides/court-dimensions/): The court layout you will be playing on.
+- [Return of serve](/guides/return-of-serve/): How to return the serve, indoors or out.
+- Find open play near you: browse the [US city list](/cities/), including [Miami, FL](/cities/miami-fl/), [Boston, MA](/cities/boston-ma/), [Minneapolis, MN](/cities/minneapolis-mn/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.

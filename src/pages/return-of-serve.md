@@ -123,4 +123,12 @@ See [pickleball serving rules explained](/guides/serving-rules/) for what the se
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Faults explained](/guides/faults/): Which mistakes end the rally after the return.
+- [Practice drills](/guides/practice-drills/): Serve and return drills to build a reliable return.
+- [Stacking explained](/guides/stacking/): How the receiving team may line up in doubles.
+- [Singles rules](/guides/singles/): How serving and returning work in singles.
+- Find open play near you: browse the [US city list](/cities/), including [Miami, FL](/cities/miami-fl/), [Philadelphia, PA](/cities/philadelphia-pa/), [Minneapolis, MN](/cities/minneapolis-mn/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.

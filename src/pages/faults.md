@@ -138,4 +138,12 @@ These are the rulebook rules for players calling faults on each other.
 - Ready to play? See [how to find beginner-friendly open play](/guides/find-open-play/).
 - Find a city: browse our [US city list](/cities/).
 
+## Related guides and city pages
+
+- [Court dimensions and lines](/guides/court-dimensions/): The lines and zones behind many fault calls.
+- [Return of serve](/guides/return-of-serve/): The double bounce rule that follows the serve and return.
+- [Singles rules](/guides/singles/): How faults and scoring work in singles.
+- [Stacking explained](/guides/stacking/): Doubles positions and the serving order.
+- Find open play near you: browse the [US city list](/cities/), including [Washington, DC](/cities/washington-dc/), [Philadelphia, PA](/cities/philadelphia-pa/), [New York City, NY](/cities/new-york-city-ny/).
+
 We have a material connection to AIKAI, disclosed above and on our [About](/about/) page.
