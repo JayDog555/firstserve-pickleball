@@ -293,6 +293,8 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/court-dimensions/", base_path), "Court dimensions and lines"),
         (href_for("/guides/faults/", base_path), "Faults explained"),
         (href_for("/guides/singles/", base_path), "Singles rules"),
+        (href_for("/guides/wrong-server-receiver-position/", base_path), "Wrong server and positions"),
+        (href_for("/guides/timeouts-and-injuries/", base_path), "Time-outs and injuries"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -363,6 +365,8 @@ BEGINNER_GUIDES = [
     ("/guides/court-dimensions/", "Court dimensions and lines", "Court size, the lines, and what each zone is for."),
     ("/guides/faults/", "Faults explained", "What counts as a fault and how faults are called."),
     ("/guides/singles/", "Singles rules", "How singles scoring and serving differ from doubles."),
+    ("/guides/wrong-server-receiver-position/", "Wrong server and positions", "What to do when the wrong player serves, receives, or stands in the wrong spot."),
+    ("/guides/timeouts-and-injuries/", "Time-outs and injuries", "How many time-outs each side gets, and what happens when a player is hurt."),
 ]
 
 FEATURED_CITY_PAGES = [
@@ -586,6 +590,8 @@ def write_page(
         "court_href": href_for("/guides/court-dimensions/", base_path),
         "faults_href": href_for("/guides/faults/", base_path),
         "singles_href": href_for("/guides/singles/", base_path),
+        "wrong_server_href": href_for("/guides/wrong-server-receiver-position/", base_path),
+        "timeouts_href": href_for("/guides/timeouts-and-injuries/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -612,6 +618,8 @@ def write_page(
         "aria_court": nav_current(permalink, "/guides/court-dimensions/"),
         "aria_faults": nav_current(permalink, "/guides/faults/"),
         "aria_singles": nav_current(permalink, "/guides/singles/"),
+        "aria_wrong_server": nav_current(permalink, "/guides/wrong-server-receiver-position/"),
+        "aria_timeouts": nav_current(permalink, "/guides/timeouts-and-injuries/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,
