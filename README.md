@@ -48,6 +48,8 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/singles.md` | `dist/guides/singles/index.html` |
 | `src/pages/wrong-server-receiver-position.md` | `dist/guides/wrong-server-receiver-position/index.html` |
 | `src/pages/timeouts-and-injuries.md` | `dist/guides/timeouts-and-injuries/index.html` |
+| `src/pages/paddle-grip.md` | `dist/guides/paddle-grip/index.html` |
+| `src/pages/pickleball-terms.md` | `dist/guides/pickleball-terms/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -83,6 +85,8 @@ National guides:
 - Pickleball singles rules explained for beginners (live)
 - Wrong server, wrong receiver, and wrong positions in pickleball explained for beginners (live)
 - Pickleball time-outs, injuries, and breaks explained for beginners (live)
+- How to hold a pickleball paddle: grips explained for beginners (live)
+- Pickleball terms explained for beginners: a glossary (live)
 - Coach Referral Program (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):

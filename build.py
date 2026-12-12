@@ -295,6 +295,8 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/singles/", base_path), "Singles rules"),
         (href_for("/guides/wrong-server-receiver-position/", base_path), "Wrong server and positions"),
         (href_for("/guides/timeouts-and-injuries/", base_path), "Time-outs and injuries"),
+        (href_for("/guides/paddle-grip/", base_path), "How to hold the paddle"),
+        (href_for("/guides/pickleball-terms/", base_path), "Pickleball terms"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -367,6 +369,8 @@ BEGINNER_GUIDES = [
     ("/guides/singles/", "Singles rules", "How singles scoring and serving differ from doubles."),
     ("/guides/wrong-server-receiver-position/", "Wrong server and positions", "What to do when the wrong player serves, receives, or stands in the wrong spot."),
     ("/guides/timeouts-and-injuries/", "Time-outs and injuries", "How many time-outs each side gets, and what happens when a player is hurt."),
+    ("/guides/paddle-grip/", "How to hold the paddle", "Continental, eastern, and western grips, grip pressure, and the ready position."),
+    ("/guides/pickleball-terms/", "Pickleball terms", "A plain-language glossary of the words you will hear at open play."),
 ]
 
 FEATURED_CITY_PAGES = [
@@ -592,6 +596,8 @@ def write_page(
         "singles_href": href_for("/guides/singles/", base_path),
         "wrong_server_href": href_for("/guides/wrong-server-receiver-position/", base_path),
         "timeouts_href": href_for("/guides/timeouts-and-injuries/", base_path),
+        "grip_href": href_for("/guides/paddle-grip/", base_path),
+        "terms_href": href_for("/guides/pickleball-terms/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -620,6 +626,8 @@ def write_page(
         "aria_singles": nav_current(permalink, "/guides/singles/"),
         "aria_wrong_server": nav_current(permalink, "/guides/wrong-server-receiver-position/"),
         "aria_timeouts": nav_current(permalink, "/guides/timeouts-and-injuries/"),
+        "aria_grip": nav_current(permalink, "/guides/paddle-grip/"),
+        "aria_terms": nav_current(permalink, "/guides/pickleball-terms/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,
