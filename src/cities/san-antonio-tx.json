@@ -1,0 +1,129 @@
+{
+  "slug": "san-antonio-tx",
+  "name": "San Antonio, TX",
+  "region": "Texas",
+  "intro": "A starter list for San Antonio, verified on the City of San Antonio Parks and Recreation pickleball page as of December 12, 2026. The city says it has several indoor and outdoor pickleball courts at parks across San Antonio, available first come, first served, and that some courts are not lighted. Courts at Hamilton Community Center are available Saturday, 10 a.m. to 2 p.m., and all other listed courts are available during park hours. To learn the game, the city points players to a Pickleball 101 class through its Fitness in the Park program, with equipment provided. The city page does not publish court counts, fees, or which courts have lights, so call 3-1-1 (210-207-6000) before you go if those details matter. New to open play? Start with the national guides linked below, including our guides to finding open play, what to bring, and pickleball for tennis players, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Hamilton Community Center",
+      "address": "10700 Nacogdoches Rd., San Antonio, TX 78217",
+      "open_play_times": "The city says courts at Hamilton Community Center are available Saturday, 10 a.m. to 2 p.m., first come, first served. Facility hours listed: Monday to Thursday 10 a.m. to 8 p.m., Friday 2 to 6 p.m., Saturday 10 a.m. to 4 p.m.",
+      "beginner_friendly_notes": "Skill levels are not published. The city points new players to a Pickleball 101 class through its Fitness in the Park program, with equipment provided.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count and indoor or outdoor status are not published for this location.",
+      "lights": null
+    },
+    {
+      "name": "Fairchild Park pickleball courts",
+      "address": "1214 E Crockett St, San Antonio, TX 78202",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Garza Park pickleball courts",
+      "address": "1450 Mira Vista, San Antonio, TX 78228",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Monterrey Park pickleball courts",
+      "address": "5909 W Commerce St, San Antonio, TX 78237",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Normoyle Park pickleball courts",
+      "address": "700 Culberson Ave, San Antonio, TX 78225",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Oak Haven Park pickleball courts",
+      "address": "2215 Rest Haven Dr, San Antonio, TX 78232",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Palm Heights Park pickleball courts",
+      "address": "1201 W Malone, San Antonio, TX 78225",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Piazza Italia Park pickleball courts",
+      "address": "500 Columbus, San Antonio, TX 78207",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Pittman-Sullivan Park pickleball courts",
+      "address": "1101 Iowa St, San Antonio, TX 78203",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    },
+    {
+      "name": "Tejeda Park pickleball courts",
+      "address": "541 Division, San Antonio, TX 78214",
+      "open_play_times": "Open play times are not published. The city says courts are available first come, first served during park hours, listed as 5 a.m. to 11 p.m. daily.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "Not published on the city pickleball page.",
+      "source_url": "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Pickleball",
+      "source_label": "Pickleball page, City of San Antonio Parks and Recreation",
+      "last_checked": "2026-12-12",
+      "court_info": "Listed in the city's pickleball court directory. Court count is not published on that page.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}

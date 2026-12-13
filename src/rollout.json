@@ -93,6 +93,10 @@
             {
               "name": "Houston",
               "slug": "houston-tx"
+            },
+            {
+              "name": "San Antonio",
+              "slug": "san-antonio-tx"
             }
           ]
         }

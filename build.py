@@ -297,6 +297,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/timeouts-and-injuries/", base_path), "Time-outs and injuries"),
         (href_for("/guides/paddle-grip/", base_path), "How to hold the paddle"),
         (href_for("/guides/pickleball-terms/", base_path), "Pickleball terms"),
+        (href_for("/guides/pickleball-for-tennis-players/", base_path), "Pickleball for tennis players"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -319,7 +320,7 @@ def render_cities_hub(cities: list[dict], rollout: dict, base_path: str) -> str:
         "<h1>Cities across the United States</h1>",
         "<p class='lede'>Beginner pickleball open play near you, anywhere in the US.</p>",
         "<p>We add a city page only after venues are verified on official parks or venue "
-        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live. Other cities on the rollout "
+        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live. Other cities on the rollout "
         "list are marked coming soon and are not linked until a page exists.</p>",
         "</article>",
     ]
@@ -371,6 +372,7 @@ BEGINNER_GUIDES = [
     ("/guides/timeouts-and-injuries/", "Time-outs and injuries", "How many time-outs each side gets, and what happens when a player is hurt."),
     ("/guides/paddle-grip/", "How to hold the paddle", "Continental, eastern, and western grips, grip pressure, and the ready position."),
     ("/guides/pickleball-terms/", "Pickleball terms", "A plain-language glossary of the words you will hear at open play."),
+    ("/guides/pickleball-for-tennis-players/", "Pickleball for tennis players", "How the court, serve, two-bounce rule, kitchen, and scoring differ from tennis."),
 ]
 
 FEATURED_CITY_PAGES = [
@@ -598,6 +600,7 @@ def write_page(
         "timeouts_href": href_for("/guides/timeouts-and-injuries/", base_path),
         "grip_href": href_for("/guides/paddle-grip/", base_path),
         "terms_href": href_for("/guides/pickleball-terms/", base_path),
+        "tennis_href": href_for("/guides/pickleball-for-tennis-players/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -628,6 +631,7 @@ def write_page(
         "aria_timeouts": nav_current(permalink, "/guides/timeouts-and-injuries/"),
         "aria_grip": nav_current(permalink, "/guides/paddle-grip/"),
         "aria_terms": nav_current(permalink, "/guides/pickleball-terms/"),
+        "aria_tennis": nav_current(permalink, "/guides/pickleball-for-tennis-players/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,
