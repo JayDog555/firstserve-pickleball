@@ -135,7 +135,7 @@ Most new pages should include the reusable AIKAI feature. In Markdown, add this 
 
 The build replaces it with `src/partials/aikai.html`, which links to https://aikai.co and includes this disclosure:
 
-> Disclosure: First Serve Pickleball is owned by the family behind AIKAI Pickleball.
+> Disclosure: First Serve is owned by AIKAI Pickleball.
 
 Turn the block on or off for the whole site in `src/config.json`:
 

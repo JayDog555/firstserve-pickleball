@@ -4,13 +4,13 @@ meta_description: About First Serve Pickleball, a US directory of beginner open 
 permalink: /about/
 ---
 
-{{site_name}} is a small directory for beginners looking for open play and first gear anywhere in the United States. It is owned by {{owner}}. We publish verified city pages one at a time, starting with Orange County, CA.
+{{site_name}} is a small directory for beginners looking for open play and first gear anywhere in the United States. It is owned by AIKAI Pickleball. We publish verified city pages one at a time, starting with Orange County, CA.
 
 ## Ownership and material connection (FTC)
 
-{{site_name}} is owned by {{owner}} and by the family behind [AIKAI Pickleball](https://aikai.co), a family-owned paddle brand based in Irvine, California, that ships within the US. Mentions of AIKAI, links to aikai.co, the AIKAI feature that appears on other pages, and the [Coach Referral Program](/coaches/) are a material connection under FTC endorsement guides. We are not an independent reviewer of that brand.
+First Serve is owned by [AIKAI Pickleball](https://aikai.co), a family-owned paddle brand based in Irvine, California, that ships within the US. Mentions of AIKAI, links to aikai.co, the AIKAI feature that appears on other pages, and the [Coach Referral Program](/coaches/) are a material connection under FTC endorsement guides. We are not an independent reviewer of that brand.
 
-The short disclosure used next to those features is: "Disclosure: First Serve Pickleball is owned by the family behind AIKAI Pickleball."
+The short disclosure used next to those features is: "Disclosure: First Serve is owned by AIKAI Pickleball."
 
 We still include budget, used, and non-AIKAI options in the gear guide. AIKAI is one option to consider. We do not claim it is the best paddle, and prices on aikai.co can change.
 

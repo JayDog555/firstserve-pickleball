@@ -40,6 +40,6 @@ Use the subject line "AIKAI coach referral," or click [this email link](mailto:j
 
 ## Ownership disclosure
 
-Disclosure: First Serve Pickleball is owned by the family behind AIKAI Pickleball.
+Disclosure: First Serve is owned by AIKAI Pickleball.
 
 {{FEATURE:aikai}}
