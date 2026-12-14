@@ -31,7 +31,7 @@ Our guide to [finding beginner-friendly open play](/guides/find-open-play/) expl
 
 ## Shoes
 
-Wear court shoes or tennis shoes with lateral support. Pickleball has a lot of short side-to-side steps, and road-running shoes are built for forward motion. If you are playing indoors, check whether the gym asks for non-marking soles. Many indoor facilities do.
+Wear court shoes or tennis shoes with lateral support. Pickleball has a lot of short side-to-side steps, and road-running shoes are built for forward motion. If you are playing indoors, check whether the gym asks for non-marking soles. Many indoor facilities do. See [pickleball shoes for beginners](/guides/pickleball-shoes/) for how to choose and fit court shoes.
 
 ## A paddle, or a loaner
 

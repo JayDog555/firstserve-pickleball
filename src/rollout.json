@@ -122,6 +122,15 @@
               "slug": "minneapolis-mn"
             }
           ]
+        },
+        {
+          "state": "Ohio",
+          "cities": [
+            {
+              "name": "Columbus",
+              "slug": "columbus-oh"
+            }
+          ]
         }
       ]
     },

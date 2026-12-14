@@ -1,6 +1,6 @@
 # First Serve Pickleball
 
-A small static directory of beginner-friendly pickleball open play and first-gear advice, for players anywhere in the United States. Owned by Jay Oku. Orange County, CA was the first live city page, followed by Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC, then Minneapolis, MN.
+A small static directory of beginner-friendly pickleball open play and first-gear advice, for players anywhere in the United States. Owned by Jay Oku. Orange County, CA was the first live city page, followed by Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC, then Minneapolis, MN, and Columbus, OH.
 
 The public site name is set in one place: `src/config.json` (`site_name`). Change it there and rebuild.
 
@@ -51,6 +51,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/paddle-grip.md` | `dist/guides/paddle-grip/index.html` |
 | `src/pages/pickleball-terms.md` | `dist/guides/pickleball-terms/index.html` |
 | `src/pages/pickleball-for-tennis-players.md` | `dist/guides/pickleball-for-tennis-players/index.html` |
+| `src/pages/pickleball-shoes.md` | `dist/guides/pickleball-shoes/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -89,13 +90,14 @@ National guides:
 - How to hold a pickleball paddle: grips explained for beginners (live)
 - Pickleball terms explained for beginners: a glossary (live)
 - Pickleball for tennis players: the key rule differences explained (live)
+- Pickleball shoes for beginners: court shoes vs running shoes (live)
 - Coach Referral Program (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):
 
 - West: Orange County, CA (live), Los Angeles, CA (live), San Diego, CA (live), Phoenix, AZ (live), Las Vegas, NV (live), Portland, OR (live), Seattle, WA (live), Salt Lake City, UT (live), Denver, CO (live)
 - South Central: Austin, TX (live), Dallas, TX (live), Houston, TX (live), San Antonio, TX (live)
-- Midwest: Chicago, IL (live), Minneapolis, MN (live)
+- Midwest: Chicago, IL (live), Minneapolis, MN (live), Columbus, OH (live)
 - Southeast: Atlanta, GA (live), Nashville, TN (live), Charlotte, NC (live), Tampa, FL (live), Orlando, FL (live), Miami, FL (live), Naples, FL (live)
 - Northeast: New York City (live), Boston (live), Philadelphia (live), Washington, DC (live)
 

@@ -1,0 +1,45 @@
+{
+  "slug": "columbus-oh",
+  "name": "Columbus, OH",
+  "region": "Ohio",
+  "intro": "A starter list for Columbus, verified on the Columbus Recreation and Parks Department website as of December 13, 2026. The department says it manages 118 pickleball courts at 35 locations, with 60 indoor and 58 outdoor courts, including three dedicated pickleball courts at Marion-Franklin Park. Indoor courts are striped on community center basketball courts, and most outdoor courts are striped on tennis courts. Anyone can play unstructured pick-up on any open outdoor court during park hours, and each park keeps at least one court open for non-reserved public use. Community centers also run instructional and drop-in sessions; a Leisure Card is required, and a Drop-In Sports Pass is $10 per session at any center. The city pickleball page does not publish open play times for each location, so check with the community center before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, what to bring, and pickleball shoes, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Marion-Franklin Park pickleball courts",
+      "address": "2801 Lockbourne Road, Columbus, OH 43207",
+      "open_play_times": "Open play times are not published. The city says outdoor courts are open for unstructured pick-up play during park hours, listed as 7 a.m. to 11 p.m.",
+      "beginner_friendly_notes": "Skill levels are not published. The park also has a community center; the city says community centers offer instructional and drop-in programs for a range of skill levels.",
+      "fees": "No fee is listed for pick-up play. Outdoor court reservations are $10 per hour by permit through the city Sports Office.",
+      "source_url": "https://columbusrecparks.com/wellness/athletics/pickleball/",
+      "source_label": "Pickleball page, Columbus Recreation and Parks Department",
+      "last_checked": "2026-12-13",
+      "court_info": "The city lists three dedicated outdoor pickleball courts here. The park page also lists pickleball overlays.",
+      "lights": null
+    },
+    {
+      "name": "Lazelle Woods Park pickleball court",
+      "address": "8140 Sancus Blvd, Columbus, OH 43081",
+      "open_play_times": "Open play times are not published. The city says outdoor courts are open for unstructured pick-up play during park hours, listed as 7 a.m. to 11 p.m.",
+      "beginner_friendly_notes": "Skill levels are not published. Arrive a little early and tell players on site that you are new.",
+      "fees": "No fee is listed for pick-up play. Outdoor court reservations are $10 per hour by permit through the city Sports Office.",
+      "source_url": "https://columbusrecparks.com/wellness/athletics/pickleball/",
+      "source_label": "Pickleball page, Columbus Recreation and Parks Department",
+      "last_checked": "2026-12-13",
+      "court_info": "The city says the outdoor court here is striped on a roller hockey rink. Players may bring portable nets to courts that are not dedicated.",
+      "lights": null
+    },
+    {
+      "name": "Bill McDonald Athletic Complex (indoor reservations)",
+      "address": "4990 Olentangy River Rd., Columbus, OH 43214",
+      "open_play_times": "Not listed as an open play site. The city says indoor courts here can be reserved by permit request through the Sports Office.",
+      "beginner_friendly_notes": "Useful for a group that wants to book indoor court time together. Two basketball courts must be reserved, and each basketball court fits two pickleball courts.",
+      "fees": "$100 per 2-hour block, per the city pickleball page.",
+      "source_url": "https://columbusrecparks.com/wellness/athletics/pickleball/",
+      "source_label": "Pickleball page, Columbus Recreation and Parks Department",
+      "last_checked": "2026-12-13",
+      "court_info": "Indoor pickleball striping on basketball courts.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
