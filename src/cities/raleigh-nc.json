@@ -1,0 +1,81 @@
+{
+  "slug": "raleigh-nc",
+  "name": "Raleigh, NC",
+  "region": "North Carolina",
+  "intro": "A starter list for Raleigh, verified on Raleigh Parks pages at raleighnc.gov as of December 14, 2026. The city says Raleigh Parks has 44 outdoor pickleball courts at 11 locations, with lighting on a timer from dusk until 10 p.m. at lit sites, and asks players to follow posted rules on rotating courts. Indoor open play runs at 12 community centers on a posted schedule, with a paddle-holder system or sign-in sheet for court rotation. Indoor open play costs $3 per session or $15 for a four-month pass, and nets and balls are provided, with a limited number of loaner paddles at each site. The city also lists pickleball clinics at community centers on RecLink. Method Community Park is not listed below because the city says all park access closes on January 1, 2027, for renovations. New to open play? Start with the national guides linked below, including our guides to finding open play, warming up, and what to bring, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Sanderford Road Park pickleball courts",
+      "address": "2623 Sanderford Road, Raleigh, NC 27610",
+      "open_play_times": "Organized open play times are not published on the park page. The city asks players to follow posted rules on rotating courts.",
+      "beginner_friendly_notes": "The largest outdoor site on the city list. Skill levels are not published. Arrive a little early, ask how the rotation works, and tell players you are new.",
+      "fees": "No fee is published for walk-up play. The park page says court reservations are available; see the city pickleball page for the reservation form.",
+      "source_url": "https://raleighnc.gov/parks-and-recreation/places/sanderford-road-park",
+      "source_label": "Sanderford Road Park page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "10 permanent outdoor pickleball courts, per the park page and the city pickleball page. Lighting on a timer from dusk to 10 p.m.",
+      "lights": true
+    },
+    {
+      "name": "North Hills Park pickleball courts",
+      "address": "100 Chowan Circle, Raleigh, NC 27609",
+      "open_play_times": "Organized open play times are not published. The park page lists park hours of 6 a.m. to 10 p.m. daily, and the city pickleball page describes these as drop-in only courts.",
+      "beginner_friendly_notes": "Drop-in only, with no reservations, per the city pickleball page. The park page says court reservations are not offered during open play. Skill levels are not published.",
+      "fees": "No fee is published for drop-in play.",
+      "source_url": "https://raleighnc.gov/parks-and-recreation/places/north-hills-park",
+      "source_label": "North Hills Park page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "Permanent outdoor courts. The park page lists 6 courts; the city pickleball page lists two. Lighting on a timer from dusk to 10 p.m. Questions go to pickleball@raleighnc.gov, per the park page.",
+      "lights": true
+    },
+    {
+      "name": "Baileywick Park pickleball courts",
+      "address": "9501 Baileywick Road, Raleigh, NC 27615",
+      "open_play_times": "Pickleball on covered Courts A and B: Monday to Friday noon to 4 p.m., Saturday 3 to 9 p.m., and Sunday 7 a.m. to 2 p.m., per the park's regular schedule. Check the park page for holiday schedules.",
+      "beginner_friendly_notes": "Walk-up play is first come, first served. Scheduled Raleigh Parks leagues and programs have priority on the courts. Skill levels are not published.",
+      "fees": "No fee is published for walk-up play.",
+      "source_url": "https://raleighnc.gov/parks-and-recreation/places/baileywick-park",
+      "source_label": "Baileywick Park page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "Courts A and B are covered and shared with other sports on a set schedule. The city pickleball page lists six pickleball courts here, with lights. The park has a restroom facility.",
+      "lights": true
+    },
+    {
+      "name": "Carolina Pines Park pickleball courts",
+      "address": "2305 Lake Wheeler Road, Raleigh, NC 27603",
+      "open_play_times": "Organized open play times are not published on the city pickleball page.",
+      "beginner_friendly_notes": "These are tennis courts with pickleball lines. The city says you need to bring or borrow a net. Skill levels are not published.",
+      "fees": "No fee is published for walk-up play.",
+      "source_url": "https://raleighnc.gov/pickleball",
+      "source_label": "Pickleball page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "Four courts lined on tennis courts, with lights, per the city pickleball page.",
+      "lights": true
+    },
+    {
+      "name": "Jaycee Park pickleball courts",
+      "address": "2405 Wade Avenue, Raleigh, NC",
+      "open_play_times": "Organized open play times are not published on the city pickleball page.",
+      "beginner_friendly_notes": "Tennis courts with pickleball lines. Skill levels are not published. Ask players on site how the rotation works.",
+      "fees": "No fee is published for walk-up play.",
+      "source_url": "https://raleighnc.gov/pickleball",
+      "source_label": "Pickleball page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "Two courts lined on tennis courts, with lights, per the city pickleball page.",
+      "lights": true
+    },
+    {
+      "name": "Abbotts Creek Community Center (indoor open play)",
+      "address": "9950 Durant Road, Raleigh, NC 27614",
+      "open_play_times": "Indoor open play runs on a schedule posted on the city pickleball page. The city asks players to confirm the schedule or call the facility (919-996-2770, per the park page) before going.",
+      "beginner_friendly_notes": "Courts rotate with a paddle-holder system or a sign-in sheet. Nets and balls are provided, and a limited number of loaner paddles are available. You will be asked to complete a registration form and sign a waiver when you buy a pass.",
+      "fees": "$3 per session, or $15 for a four-month pass that works at any session, per the city pickleball page. Bring exact change or a credit card.",
+      "source_url": "https://raleighnc.gov/pickleball",
+      "source_label": "Pickleball page, Raleigh Parks",
+      "last_checked": "2026-12-14",
+      "court_info": "Indoor. One of 12 Raleigh community centers the city lists for indoor open play pickleball.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}

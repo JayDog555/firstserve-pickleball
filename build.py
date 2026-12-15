@@ -299,6 +299,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/pickleball-terms/", base_path), "Pickleball terms"),
         (href_for("/guides/pickleball-for-tennis-players/", base_path), "Pickleball for tennis players"),
         (href_for("/guides/pickleball-shoes/", base_path), "Pickleball shoes"),
+        (href_for("/guides/warm-up/", base_path), "How to warm up"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -321,7 +322,7 @@ def render_cities_hub(cities: list[dict], rollout: dict, base_path: str) -> str:
         "<h1>Cities across the United States</h1>",
         "<p class='lede'>Beginner pickleball open play near you, anywhere in the US.</p>",
         "<p>We add a city page only after venues are verified on official parks or venue "
-        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live. Other cities on the rollout "
+        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live. Other cities on the rollout "
         "list are marked coming soon and are not linked until a page exists.</p>",
         "</article>",
     ]
@@ -375,6 +376,7 @@ BEGINNER_GUIDES = [
     ("/guides/pickleball-terms/", "Pickleball terms", "A plain-language glossary of the words you will hear at open play."),
     ("/guides/pickleball-for-tennis-players/", "Pickleball for tennis players", "How the court, serve, two-bounce rule, kitchen, and scoring differ from tennis."),
     ("/guides/pickleball-shoes/", "Pickleball shoes", "Why court shoes beat running shoes for pickleball, and how to check the fit."),
+    ("/guides/warm-up/", "How to warm up", "A simple 5 to 10 minute routine before you play, and how warm-ups work at open play."),
 ]
 
 FEATURED_CITY_PAGES = [
@@ -386,6 +388,7 @@ FEATURED_CITY_PAGES = [
     ("washington-dc", "Washington, DC"),
     ("minneapolis-mn", "Minneapolis, MN"),
     ("columbus-oh", "Columbus, OH"),
+    ("raleigh-nc", "Raleigh, NC"),
 ]
 
 
@@ -605,6 +608,7 @@ def write_page(
         "terms_href": href_for("/guides/pickleball-terms/", base_path),
         "tennis_href": href_for("/guides/pickleball-for-tennis-players/", base_path),
         "shoes_href": href_for("/guides/pickleball-shoes/", base_path),
+        "warmup_href": href_for("/guides/warm-up/", base_path),
         "coaches_href": href_for("/coaches/", base_path),
         "about_href": href_for("/about/", base_path),
         "aria_home": nav_current(permalink, "/"),
@@ -637,6 +641,7 @@ def write_page(
         "aria_terms": nav_current(permalink, "/guides/pickleball-terms/"),
         "aria_tennis": nav_current(permalink, "/guides/pickleball-for-tennis-players/"),
         "aria_shoes": nav_current(permalink, "/guides/pickleball-shoes/"),
+        "aria_warmup": nav_current(permalink, "/guides/warm-up/"),
         "aria_coaches": nav_current(permalink, "/coaches/"),
         "aria_about": nav_current(permalink, "/about/"),
         "content": body,
@@ -757,7 +762,7 @@ def main() -> None:
         config,
         permalink="/cities/",
         title="Cities across the United States",
-        meta_description="Find beginner pickleball open play near you, anywhere in the US. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, with more cities coming soon.",
+        meta_description="Find beginner pickleball open play near you, anywhere in the US. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, Chicago, IL, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, with more cities coming soon.",
         body=cities_index_body,
         cities=cities,
     )
