@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -50,6 +50,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [Pickleball for tennis players: the key rule differences explained](guides/pickleball-for-tennis-players/): how the court, net, underhand serve, two-bounce rule, kitchen, and scoring differ from tennis, with rule numbers from the USA Pickleball rulebook and the ITF Rules of Tennis.
 - [Pickleball shoes for beginners: court shoes vs running shoes](guides/pickleball-shoes/): why court shoes suit side-to-side play better than running shoes, how to check the fit, indoor non-marking soles, and when to replace them, with fit tips from the American Academy of Orthopaedic Surgeons.
 - [How to warm up for pickleball: a simple beginner routine](guides/warm-up/): a 5 to 10 minute routine of light cardio, dynamic movements, and easy hitting, why to save long static stretches for after you play, and how warm-ups usually work at open play, with tips from OrthoInfo, Yale Medicine, the AMA, and Mayo Clinic.
+- [Your first pickleball tournament: a beginner's guide](guides/first-tournament/): how skill and age divisions work, how registration usually works, round robin vs. double elimination, what to expect on the day, and tournament etiquette, with rules from the USA Pickleball rulebook.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}

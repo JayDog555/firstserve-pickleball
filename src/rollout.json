@@ -115,6 +115,15 @@
           ]
         },
         {
+          "state": "Indiana",
+          "cities": [
+            {
+              "name": "Indianapolis",
+              "slug": "indianapolis-in"
+            }
+          ]
+        },
+        {
           "state": "Minnesota",
           "cities": [
             {

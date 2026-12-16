@@ -1,0 +1,57 @@
+{
+  "slug": "indianapolis-in",
+  "name": "Indianapolis, IN",
+  "region": "Indiana",
+  "intro": "A starter list for Indianapolis, verified on Indy Parks pages at parks.indy.gov as of December 15, 2026. Indy Parks lists pickleball at several family centers and parks, but most park pages do not publish a current open play schedule, so the cards below say so rather than guess. The one published indoor schedule we found is the Krannert Park Fall-Winter 2026 Fun Guide. Indy Parks also says its programs and rentals are moving to a new registration system called Rec in 2027, so schedules and sign-up steps may change. Call the center or check parks.indy.gov before you go. New to open play? Start with the national guides linked below, including our guides to finding open play, indoor drop-in, and your first tournament, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Krannert Park Family Center, pickleball open gym",
+      "address": "605 S High School Rd, Indianapolis, IN 46241",
+      "open_play_times": "Pickleball open gym Monday to Friday, 1:00 to 3:00 p.m., per the Fall-Winter 2026 Fun Guide. The guide says gym times are subject to change if there are rentals.",
+      "beginner_friendly_notes": "A scheduled indoor session with a published time and price, which makes it a simple place to start. Skill levels and rotation rules are not published, so ask staff how courts rotate when you arrive.",
+      "fees": "$5 day pass, per the Fall-Winter 2026 Fun Guide.",
+      "source_url": "https://parks.indy.gov/wp-content/uploads/2023/03/Krannert-Fun-Guide-FallWinter-2026.pdf",
+      "source_label": "Krannert Park Fun Guide, Fall-Winter 2026, Indy Parks",
+      "last_checked": "2026-12-15",
+      "court_info": "Indoor gym. Court count not published. The park page says new outdoor pickleball courts are under construction, with completion anticipated for late 2026.",
+      "lights": null
+    },
+    {
+      "name": "Garfield Park, Burrello Family Center",
+      "address": "2345 Pagoda Dr, Indianapolis, IN 46203",
+      "open_play_times": "A current pickleball schedule is not published on the park page. The page lists temporary family center hours of Monday to Friday, 11 a.m. to 8 p.m., closed weekends. Call to confirm pickleball times.",
+      "beginner_friendly_notes": "The park page invites visitors to play pickleball at the Burrello Family Center. Skill levels are not published.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://parks.indy.gov/parks/garfield-park/",
+      "source_label": "Garfield Park page, Indy Parks",
+      "last_checked": "2026-12-15",
+      "court_info": "Court count not published.",
+      "lights": null
+    },
+    {
+      "name": "Broad Ripple Park",
+      "address": "1500 Broad Ripple Ave, Indianapolis, IN 46220",
+      "open_play_times": "Open play times are not published. The park page lists family center hours of Monday to Friday, 9 a.m. to 8 p.m., and Saturday, 9 a.m. to 5 p.m., closed Sunday.",
+      "beginner_friendly_notes": "The park page describes pickleball on the outdoor courts and in the family center gymnasium. Skill levels are not published.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://parks.indy.gov/parks/broad-ripple-park/",
+      "source_label": "Broad Ripple Park page, Indy Parks",
+      "last_checked": "2026-12-15",
+      "court_info": "Outdoor courts and an indoor gymnasium, per the park page. Court count not published.",
+      "lights": null
+    },
+    {
+      "name": "Ellenberger Park pickleball courts",
+      "address": "5301 E St Clair St, Indianapolis, IN 46219",
+      "open_play_times": "Open play times are not published on the park page.",
+      "beginner_friendly_notes": "The park page lists pickleball courts alongside multiple tennis courts. Skill levels and rotation rules are not published, so ask players on site how the courts rotate.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://parks.indy.gov/parks/ellenberger-park/",
+      "source_label": "Ellenberger Park page, Indy Parks",
+      "last_checked": "2026-12-15",
+      "court_info": "Outdoor pickleball courts, per the park page. Court count not published.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
