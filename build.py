@@ -301,6 +301,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/pickleball-shoes/", base_path), "Pickleball shoes"),
         (href_for("/guides/warm-up/", base_path), "How to warm up"),
         (href_for("/guides/first-tournament/", base_path), "Your first tournament"),
+        (href_for("/guides/how-to-play/", base_path), "How to play"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -379,6 +380,7 @@ BEGINNER_GUIDES = [
     ("/guides/pickleball-shoes/", "Pickleball shoes", "Why court shoes beat running shoes for pickleball, and how to check the fit."),
     ("/guides/warm-up/", "How to warm up", "A simple 5 to 10 minute routine before you play, and how warm-ups work at open play."),
     ("/guides/first-tournament/", "Your first tournament", "How divisions, registration, round robin and double elimination brackets, and tournament day usually work."),
+    ("/guides/how-to-play/", "How to play", "The basic rules on one page: the serve, the two-bounce rule, the kitchen, scoring, and common faults."),
 ]
 
 FEATURED_CITY_PAGES = [

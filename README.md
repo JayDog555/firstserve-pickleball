@@ -54,6 +54,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/pickleball-shoes.md` | `dist/guides/pickleball-shoes/index.html` |
 | `src/pages/warm-up.md` | `dist/guides/warm-up/index.html` |
 | `src/pages/first-tournament.md` | `dist/guides/first-tournament/index.html` |
+| `src/pages/how-to-play.md` | `dist/guides/how-to-play/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -95,6 +96,7 @@ National guides:
 - Pickleball shoes for beginners: court shoes vs running shoes (live)
 - How to warm up for pickleball: a simple beginner routine (live)
 - Your first pickleball tournament: a beginner's guide (live)
+- How to play pickleball: the basic rules for beginners (live)
 - Coach Referral Program (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):
