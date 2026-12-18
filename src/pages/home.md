@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Kansas City, MO, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -52,6 +52,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [How to warm up for pickleball: a simple beginner routine](guides/warm-up/): a 5 to 10 minute routine of light cardio, dynamic movements, and easy hitting, why to save long static stretches for after you play, and how warm-ups usually work at open play, with tips from OrthoInfo, Yale Medicine, the AMA, and Mayo Clinic.
 - [Your first pickleball tournament: a beginner's guide](guides/first-tournament/): how skill and age divisions work, how registration usually works, round robin vs. double elimination, what to expect on the day, and tournament etiquette, with rules from the USA Pickleball rulebook.
 - [How to play pickleball: the basic rules for beginners](guides/how-to-play/): the serve, the two-bounce rule, the kitchen, side-out and rally scoring, line calls, and common faults on one page, checked against the USA Pickleball rules summary.
+- [Pickleball eye protection for beginners](guides/eye-protection/): whether USA Pickleball requires safety glasses, what ASTM F3164 means, how sports goggles differ from regular glasses, and practical anti-fog tips, with sources from USA Pickleball, the American Academy of Ophthalmology, and ASTM.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}

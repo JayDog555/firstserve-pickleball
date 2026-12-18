@@ -1,0 +1,69 @@
+{
+  "slug": "kansas-city-mo",
+  "name": "Kansas City, MO",
+  "region": "Missouri",
+  "intro": "A starter list for Kansas City, verified on Kansas City Parks & Recreation pages at kcparks.org as of December 17, 2026. KC Parks runs scheduled indoor drop-in pickleball for adults 18+ at multiple community centers with published recreational and beginner sessions, plus dedicated outdoor pickleball courts at Platte Purchase Park, Hodge Park, and Sunnyside Park. Call KC Parks at 816-513-7500 or check kcparks.org before you go, since community center date blocks and seasonal light schedules change. New to open play? Start with the national guides linked below, including our guides to finding open play, indoor drop-in, and eye protection, or browse all US cities.",
+  "venues": [
+    {
+      "name": "Tony Aguirre Community Center, indoor drop-in pickleball",
+      "address": "2050 W Pennway St, Kansas City, MO 64108",
+      "open_play_times": "Ongoing recreational and beginner drop-in: Monday, Wednesday, and Friday, 8:00 to 11:00 a.m.; Saturday, 10:00 a.m. to noon, per the KC Parks pickleball program page.",
+      "beginner_friendly_notes": "Listed specifically under Recreational/Beginner Players for ages 18+. One of the most predictable indoor drop-in options in the city because the schedule is listed as ongoing.",
+      "fees": "$5 per adult, $3 for active agers (KC Parks Activity Code 263508093).",
+      "source_url": "https://kcparks.org/programs/pickleball-2/",
+      "source_label": "Pickleball program page, Kansas City Parks & Recreation",
+      "last_checked": "2026-12-17",
+      "court_info": "Indoor community center gym. Court count not published.",
+      "lights": true
+    },
+    {
+      "name": "Kansas City North Community Center, indoor drop-in pickleball",
+      "address": "3930 N. Antioch Rd, Kansas City, MO 64117",
+      "open_play_times": "Recreational and beginner drop-in: Monday, Tuesday, Thursday, and Friday, 8:00 to 11:30 a.m., in published seasonal blocks (Oct 26 to Dec 16, Jan 4 to Feb 28, and Mar 1 to May 2). Advanced play is listed separately on Tuesday, Thursday, and Sunday from noon to 2:30 p.m.",
+      "beginner_friendly_notes": "Separates recreational/beginner sessions from advanced sessions, which helps new players find even games. Check the exact seasonal date block before showing up.",
+      "fees": "$5 per adult, $3 for active agers (KC Parks Activity Code 263508093).",
+      "source_url": "https://kcparks.org/programs/pickleball-2/",
+      "source_label": "Pickleball program page, Kansas City Parks & Recreation",
+      "last_checked": "2026-12-17",
+      "court_info": "Indoor community center gym. Court count not published.",
+      "lights": true
+    },
+    {
+      "name": "Platte Purchase Park Pickleball Courts",
+      "address": "2400 NW 100th St, Kansas City, MO 64154",
+      "open_play_times": "Park hours are 5:00 a.m. to midnight daily. Specific open play rotation hours are not published on the park page.",
+      "beginner_friendly_notes": "Dedicated 8-court outdoor complex. KC Parks notes that court lights are off through January 2, 2027 due to the Winter Magic Holiday Light Display, so plan for daylight hours until then.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://kcparks.org/places/platte-park-pickleball-courts/",
+      "source_label": "Platte Purchase Park Pickleball Courts, KC Parks",
+      "last_checked": "2026-12-17",
+      "court_info": "8 outdoor pickleball courts.",
+      "lights": true
+    },
+    {
+      "name": "Hodge Park Pickleball Courts",
+      "address": "9598 NE Reinking Rd, Kansas City, MO 64156",
+      "open_play_times": "Park hours are 5:00 a.m. to midnight daily. Specific open play hours are not published on the park page.",
+      "beginner_friendly_notes": "Large 12-court outdoor complex with seasonal restrooms. With 12 dedicated courts, beginners usually have an easier time finding an open court or a lower-level rotation.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://kcparks.org/places/hodge-park-pickleball-courts/",
+      "source_label": "Hodge Park Pickleball Courts, KC Parks",
+      "last_checked": "2026-12-17",
+      "court_info": "12 outdoor pickleball courts, seasonal restrooms. Sports-grade lighting is listed as coming soon.",
+      "lights": null
+    },
+    {
+      "name": "Sunnyside Park Pickleball Courts",
+      "address": "8329 Summit St, Kansas City, MO 64114",
+      "open_play_times": "Park hours are 5:00 a.m. to midnight daily. Specific open play hours are not published on the park page.",
+      "beginner_friendly_notes": "Two dedicated outdoor courts with posted signs for recommended rotation procedures, player rules, and ADA-compliant bench seating, which makes court rotation clear for newer players.",
+      "fees": "Not published on the park page.",
+      "source_url": "https://kcparks.org/places/sunnyside-park-pickleball-courts/",
+      "source_label": "Sunnyside Park Pickleball Courts, KC Parks",
+      "last_checked": "2026-12-17",
+      "court_info": "2 dedicated outdoor pickleball courts.",
+      "lights": null
+    }
+  ],
+  "show_aikai_feature": true
+}
