@@ -3,8 +3,8 @@
   "owner": "Jay Oku",
   "tagline": "Beginner pickleball open play near you, anywhere in the US.",
   "description": "Find beginner-friendly pickleball open play near you, anywhere in the US, plus honest first-gear advice. City listings come from official parks pages only.",
-  "base_url": "https://jaydog555.github.io/firstserve-pickleball",
-  "base_path": "/firstserve-pickleball",
+  "base_url": "https://firstservepickleball.us",
+  "base_path": "",
   "region_focus": "United States",
   "features": {
     "aikai": true

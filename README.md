@@ -13,7 +13,7 @@ python3 -m http.server 8080 --directory dist
 
 Then open http://127.0.0.1:8080/
 
-If `base_path` is set (the published site uses `/firstserve-pickleball`), serve the built files under that subpath, or open the GitHub Pages URL. There are no runtime dependencies. The builder is a single Python 3 script.
+The published site is https://firstservepickleball.us at the host root, so `base_path` is empty and that local URL matches production paths. If `base_path` is set, serve the built files under that subpath. There are no runtime dependencies. The builder is a single Python 3 script.
 
 ## What gets built
 
@@ -187,8 +187,8 @@ Leave `url` empty until Jay approves the affiliate accounts. The build then prin
 `base_url` (no trailing slash) is the public origin. Canonical tags, `sitemap.xml`, and `robots.txt` use it. `base_path` is the subpath when the site is not at the host root. The build prefixes internal root-relative links (nav, footer, in-page links, and the stylesheet) with it, and leaves external links alone. The published site uses:
 
 ```json
-"base_url": "https://jaydog555.github.io/firstserve-pickleball",
-"base_path": "/firstserve-pickleball"
+"base_url": "https://firstservepickleball.us",
+"base_path": ""
 ```
 
 For a custom domain served at the host root, set `base_url` to that origin and set `base_path` to `""`. Root-relative links then stay `/about/`, `/cities/`, and `/styles.css`.
