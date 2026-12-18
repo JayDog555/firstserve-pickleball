@@ -24,6 +24,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/home.md` | `dist/index.html` |
 | `src/pages/about.md` | `dist/about/index.html` |
 | `src/pages/coaches.md` | `dist/coaches/index.html` |
+| `src/pages/featured-listings.md` | `dist/featured-listings/index.html` |
 | `src/pages/find-open-play.md` | `dist/guides/find-open-play/index.html` |
 | `src/pages/first-paddle.md` | `dist/guides/first-paddle/index.html` |
 | `src/pages/what-to-bring.md` | `dist/guides/what-to-bring/index.html` |
@@ -98,6 +99,7 @@ National guides:
 - Your first pickleball tournament: a beginner's guide (live)
 - How to play pickleball: the basic rules for beginners (live)
 - Coach Referral Program (live)
+- Featured listings (live)
 
 City rollout (only live cities are linked on the site; coming-soon names are plain text):
 
@@ -167,6 +169,12 @@ The page at `/coaches/` uses config values for the promo details:
 
 In `src/pages/coaches.md`, `{{COACH_DISCOUNT}}`, `{{COACH_COMMISSION}}`, and `{{REWARD_PADDLE}}` are replaced at build time. Coaches are assigned one numbered code from COACH-01 through COACH-10, with a matching link in the form `https://aikai.co/discount/COACH-XX`.
 
+## Featured listings
+
+The page at `/featured-listings/` explains the free basic listing and the optional paid placements. Basic listings for parks, public courts, and venues stay free and cannot be bought. A Featured spot on one city page is $29 per month or $290 per year, with a founding price of $19 per month for 12 months. A Coach or Program Profile is $19 per month or $190 per year, with a founding price of $12 per month for 12 months.
+
+Paid placements are labeled Featured or Sponsored, include the line "Paid placement," and sit apart from free listings. The About page states the same rules. No payment is collected on the site.
+
 ## Affiliate links
 
 Edit `src/links.json`. Each key matches a `{{AFFILIATE:key}}` token in the Markdown pages.
@@ -197,6 +205,7 @@ For a custom domain served at the host root, set `base_url` to that origin and s
 
 - No tracking scripts.
 - Every published venue needs an official source and a last-checked date.
-- The About page includes FTC disclosures for AIKAI ownership and for affiliate links.
+- The About page includes FTC disclosures for AIKAI ownership, affiliate links, and paid placements.
+- Basic listings stay free. Paid placements are labeled Featured or Sponsored.
 - Most new pages should include `{{FEATURE:aikai}}` (one block per page).
 - Avoid em dashes in public copy.

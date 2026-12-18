@@ -1,6 +1,6 @@
 ---
 title: About
-meta_description: About First Serve Pickleball, a US directory of beginner open play, plus FTC disclosures for AIKAI ownership, the coach referral program, and affiliate links.
+meta_description: About First Serve Pickleball, a US directory of beginner open play, plus FTC disclosures for AIKAI ownership, the coach referral program, affiliate links, and paid placements.
 permalink: /about/
 ---
 
@@ -35,8 +35,22 @@ Some product links on this site may be affiliate links to brands other than AIKA
 
 Until those URLs are in place, product names such as a brand or a retailer appear as ordinary text, not as paid links.
 
-We do not accept payment from parks or venues to be listed. Recommendations in the gear guide are written for beginners first. Because of our connection to AIKAI, those mentions are also disclosed on this page and next to the feature block.
+Recommendations in the gear guide are written for beginners first. Because of our connection to AIKAI, those mentions are also disclosed on this page and next to the feature block.
+
+## Paid placements
+
+Basic listings are always free. Parks, public courts, and venues are listed at no cost, and a basic listing cannot be bought. Corrections are free for everyone.
+
+Optional paid placements are separate. A club, facility, or coach can pay for a [Featured spot on a city page](/featured-listings/) or a Coach or Program Profile. Every paid placement is labeled Featured or Sponsored, and the card includes the line "Paid placement." Paid placements sit in their own block above the free listings. They never change the order of free listings, and they never appear in our guides.
+
+Paying does not change any fact on a listing. Facts stay sourced from official pages, with a last-checked date. A description supplied by the buyer is shown as the buyer's own words. Links from a paid placement to the buyer's site are sponsored links.
+
+If a Featured buyer is also an [AIKAI coach referral partner](/coaches/), both disclosures appear: the Featured label and "Disclosure: First Serve is owned by AIKAI Pickleball."
+
+If a buyer stops paying, the Featured card is removed and any free basic listing stays.
+
+Prices and how to ask about a placement are on the [Featured listings](/featured-listings/) page. No payment is collected on this site.
 
 ## Contact
 
-For corrections or a city you would like us to research next, reach {{owner}} through the usual channels you already use. Please send an official source URL with any listing correction. Coaches who want to join the referral program can email [jay@aikai.co](mailto:jay@aikai.co?subject=AIKAI%20coach%20referral).
+For corrections or a city you would like us to research next, reach {{owner}} through the usual channels you already use. Please send an official source URL with any listing correction. Coaches who want to join the referral program can email [jay@aikai.co](mailto:jay@aikai.co?subject=AIKAI%20coach%20referral). Clubs, facilities, and coaches who want a free listing or a Featured placement can start from the [Featured listings](/featured-listings/) page.
