@@ -23,6 +23,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | --- | --- |
 | `src/pages/home.md` | `dist/index.html` |
 | `src/pages/about.md` | `dist/about/index.html` |
+| `src/pages/privacy.md` | `dist/privacy/index.html` |
 | `src/pages/coaches.md` | `dist/coaches/index.html` |
 | `src/pages/featured-listings.md` | `dist/featured-listings/index.html` |
 | `src/pages/find-open-play.md` | `dist/guides/find-open-play/index.html` |
@@ -59,7 +60,8 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
-| `src/static/styles.css` | `dist/styles.css` |
+| `src/partials/signup-checklist.html` | appended to guide pages and city pages |
+| `src/static/` | copied into `dist/`, including `styles.css` and `checklist/first-serve-beginner-checklist.pdf` |
 
 ## Planned pages
 
@@ -174,6 +176,12 @@ In `src/pages/coaches.md`, `{{COACH_DISCOUNT}}`, `{{COACH_COMMISSION}}`, and `{{
 The page at `/featured-listings/` explains the free basic listing and the optional paid placements. Basic listings for parks, public courts, and venues stay free and cannot be bought. A Featured spot on one city page is $29 per month or $290 per year, with a founding price of $19 per month for 12 months. A Coach or Program Profile is $19 per month or $190 per year, with a founding price of $12 per month for 12 months.
 
 Paid placements are labeled Featured or Sponsored, include the line "Paid placement," and sit apart from free listings. The About page states the same rules. No payment is collected on the site.
+
+## Beginner checklist and email signup
+
+Guide pages (`/guides/...`) and city pages (`/cities/<slug>/`) end with a signup form. It posts the email address to Kit. No other fields are collected on the form. The note at `/privacy/` explains what is stored, that signup uses double opt-in, and how to unsubscribe.
+
+The printable checklist is committed at `src/static/checklist/first-serve-beginner-checklist.pdf`. The build copies it to `dist/checklist/first-serve-beginner-checklist.pdf`, published at `https://firstservepickleball.us/checklist/first-serve-beginner-checklist.pdf`. The one-page source used to generate that PDF is `src/checklist/first-serve-beginner-checklist.html`.
 
 ## Affiliate links
 

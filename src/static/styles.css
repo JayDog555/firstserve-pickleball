@@ -37,7 +37,8 @@ a {
 a:hover { color: var(--accent-dark); }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible {
   outline: 3px solid var(--highlight);
   outline-offset: 2px;
 }
@@ -310,6 +311,78 @@ p, li { color: var(--ink); }
   border-top: 1px solid var(--line);
   padding-top: 0.65rem;
   margin-top: 0.35rem;
+}
+
+.signup-checklist {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 1rem 1.15rem 1.1rem;
+  margin: 2rem 0 0;
+  width: min(var(--max), 100%);
+}
+
+.signup-checklist h2 {
+  margin: 0 0 0.45rem;
+  padding-top: 0;
+  font-size: 1.35rem;
+}
+
+.signup-checklist p { margin: 0 0 0.55rem; }
+
+.signup-kicker {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-dark);
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.signup-checklist form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.6rem;
+  align-items: center;
+  margin: 0.85rem 0 0.7rem;
+}
+
+.signup-checklist label {
+  flex: 1 0 100%;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.signup-checklist input[type="email"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+}
+
+.signup-checklist button {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  padding: 0.58rem 0.95rem;
+  cursor: pointer;
+}
+
+.signup-checklist button:hover { background: var(--accent-dark); }
+
+.signup-checklist p.signup-privacy {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
 }
 
 .city-back {

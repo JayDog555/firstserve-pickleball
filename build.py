@@ -230,6 +230,30 @@ def css_href_for(base_path: str = "") -> str:
     return prefix_root_relative("/styles.css", base_path)
 
 
+def copy_static_files() -> None:
+    """Copy src/static/ into dist/, including files in subdirectories."""
+    static_root = SRC / "static"
+    for path in static_root.rglob("*"):
+        if not path.is_file():
+            continue
+        dest = DIST / path.relative_to(static_root)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(path, dest)
+    checklist = DIST / "checklist" / "first-serve-beginner-checklist.pdf"
+    if not checklist.is_file():
+        raise FileNotFoundError(
+            "Missing src/static/checklist/first-serve-beginner-checklist.pdf"
+        )
+
+
+def signup_checklist_html() -> str:
+    """Email signup shown at the bottom of guide pages and city pages."""
+    path = SRC / "partials" / "signup-checklist.html"
+    if not path.exists():
+        raise FileNotFoundError(f"Missing signup partial: {path}")
+    return path.read_text(encoding="utf-8").strip()
+
+
 def href_for(to_permalink: str, base_path: str = "") -> str:
     # Root-relative, then prefixed, so nav and footer work on a subpath
     # and stay root-relative when base_path is empty (custom domain).
@@ -455,6 +479,7 @@ def render_city_page(city: dict, config: dict) -> str:
             "soon, or see the README for how to add a verified listing.</p></div>"
         )
         parts.append(city_start_here_html(city, config))
+        parts.append(signup_checklist_html())
         return "\n".join(parts)
 
     parts.append("<div class='notice'><p>Always confirm hours, fees, and reserved-court rules on the official source link. Last checked dates are on each card.</p></div>")
@@ -499,6 +524,7 @@ def render_city_page(city: dict, config: dict) -> str:
         block.append("</dl></article>")
         parts.append("\n".join(block))
     parts.append(city_start_here_html(city, config))
+    parts.append(signup_checklist_html())
     return "\n".join(parts)
 
 
@@ -619,6 +645,7 @@ def write_page(
         "coaches_href": href_for("/coaches/", base_path),
         "featured_href": href_for("/featured-listings/", base_path),
         "about_href": href_for("/about/", base_path),
+        "privacy_href": href_for("/privacy/", base_path),
         "aria_home": nav_current(permalink, "/"),
         "aria_cities": nav_current(permalink, "/cities/"),
         "aria_open_play": nav_current(permalink, "/guides/find-open-play/"),
@@ -719,7 +746,7 @@ def main() -> None:
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
-    shutil.copy2(SRC / "static" / "styles.css", DIST / "styles.css")
+    copy_static_files()
 
     permalinks: list[str] = []
 
@@ -752,6 +779,8 @@ def main() -> None:
             wrapped = html_body
         else:
             wrapped = f"<article class='prose'>\n{html_body}\n</article>"
+        if permalink.startswith("/guides/"):
+            wrapped += "\n" + signup_checklist_html()
         write_page(
             template,
             config,
