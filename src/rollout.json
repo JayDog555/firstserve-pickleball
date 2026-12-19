@@ -17,6 +17,10 @@
             {
               "name": "San Diego",
               "slug": "san-diego-ca"
+            },
+            {
+              "name": "San Francisco",
+              "slug": "san-francisco-ca"
             }
           ]
         },

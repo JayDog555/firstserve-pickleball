@@ -1,0 +1,81 @@
+{
+  "slug": "san-francisco-ca",
+  "name": "San Francisco",
+  "region": "California",
+  "intro": "Beginner-friendly pickleball open play in San Francisco, California. Listings below are verified from San Francisco Recreation and Parks and the official Goldman Tennis Center operator page. Outdoor courts at Larsen and Louis Sutter offer free dedicated open play, several rec centers run free indoor drop-in hours seasonally, and reservable public courts are booked through rec.us/sfrecpark ($5/hr) or Lifetime Activities at Golden Gate Park.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Carl Larsen Park",
+      "address": "19th Avenue and Vicente, San Francisco, CA 94116",
+      "court_info": "8 dedicated outdoor pickleball courts with permanent nets; restrooms on site",
+      "lights": false,
+      "open_play_times": "All 8 courts are dedicated open play daily during park hours (5:00 a.m. to midnight, daylight play since courts are unlit). Check the SF Rec & Park Pickleball Court Directory for occasional tournament permits.",
+      "beginner_friendly_notes": "Dedicated always-open-play outdoor complex with 8 permanent nets, making it one of the easiest walk-up spots in San Francisco for newer players.",
+      "fees": "Free for walk-up open play.",
+      "source_url": "https://sfrecpark.org/1772/Pickleball-Court-Directory",
+      "source_label": "San Francisco Recreation & Parks Pickleball Court Directory",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Louis Sutter Playground",
+      "address": "Wayland and University, San Francisco, CA 94134",
+      "court_info": "6 dedicated outdoor pickleball courts with permanent nets; parking and restrooms on site",
+      "lights": false,
+      "open_play_times": "All 6 courts are dedicated open play daily during park hours (6:00 a.m. to 10:00 p.m., daylight play since courts are unlit).",
+      "beginner_friendly_notes": "Dedicated always-open-play courts with 6 permanent nets and on-site parking, so you do not need a reservation or your own net.",
+      "fees": "Free for walk-up open play.",
+      "source_url": "https://sfrecpark.org/facilities/facility/details/Louis-Sutter-Playground-254",
+      "source_label": "San Francisco Recreation & Parks: Louis Sutter Playground",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Upper Noe Recreation Center",
+      "address": "295 Day Street, San Francisco, CA 94131",
+      "court_info": "2 lighted outdoor pickleball courts and 4 indoor gymnasium courts; restrooms on site",
+      "lights": true,
+      "open_play_times": "Outdoor dedicated open play: Tuesday and Thursday, 10:30 a.m. to 1:30 p.m. Indoor gymnasium drop-in pickleball (Fall schedule): Tuesday and Thursday, 9:00 a.m. to 1:30 p.m. Check the facility page for seasonal schedule updates.",
+      "beginner_friendly_notes": "Beginner-friendly stop where a pickleball net, paddles, and balls are available to borrow Tuesday through Friday (10:00 a.m. to 7:00 p.m.) and Saturday (9:00 a.m. to 4:00 p.m.). Indoor nets are provided; indoor balls are recommended inside the gym.",
+      "fees": "Free for drop-in open play. Reservable outdoor court times are $5 per hour per court via rec.us/sfrecpark.",
+      "source_url": "https://www.sfrecpark.org/Facilities/Facility/Details/Upper-Noe-Recreation-Center-112",
+      "source_label": "San Francisco Recreation & Parks: Upper Noe Recreation Center",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Moscone Recreation Center",
+      "address": "1800 Chestnut Street, San Francisco, CA 94117",
+      "court_info": "6 lighted outdoor pickleball courts (4 rolling nets provided; 4 courts reservable) and 1 indoor gymnasium court; restrooms on site",
+      "lights": true,
+      "open_play_times": "Indoor gymnasium drop-in pickleball (Fall schedule): Tuesday and Thursday, 1:00 p.m. to 3:00 p.m. Outdoor open play follows the posted Moscone pickleball schedule; park hours are 6:00 a.m. to 11:00 p.m.",
+      "beginner_friendly_notes": "Offers both lighted outdoor courts with rolling nets and indoor afternoon drop-in play. Check the facility page for seasonal gym schedules.",
+      "fees": "Free for drop-in open play. Reservable outdoor courts are $5 per hour per court via rec.us/sfrecpark.",
+      "source_url": "https://sfrecpark.org/Facilities/Facility/Details/Moscone-Rec-Center-101",
+      "source_label": "San Francisco Recreation & Parks: Moscone Rec Center",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Glen Canyon Park Recreation Center",
+      "address": "70 Elk Street, San Francisco, CA 94131",
+      "court_info": "3 indoor gymnasium pickleball courts with nets provided; restrooms on site",
+      "lights": true,
+      "open_play_times": "Indoor drop-in pickleball (Fall schedule): Wednesday and Thursday, 12:30 p.m. to 2:30 p.m., and Friday, 4:30 p.m. to 7:30 p.m. Check the facility page for holiday and seasonal schedule changes.",
+      "beginner_friendly_notes": "Consistent indoor drop-in option on windy or foggy days, with nets provided in the gym. SF Rec & Park recommends bringing indoor pickleballs.",
+      "fees": "Free drop-in open gym; confirm current seasonal drop-in rules on the facility page.",
+      "source_url": "https://sfrecpark.org/Facilities/Facility/Details/Glen-Canyon-Park-Recreation-Center-89",
+      "source_label": "San Francisco Recreation & Parks: Glen Canyon Park Recreation Center",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Lisa and Douglas Goldman Tennis Center (Golden Gate Park)",
+      "address": "50 Bowling Green Drive, San Francisco, CA 94117",
+      "court_info": "1 lighted dedicated pickleball court and 4 lighted multi-use mini courts with pickleball dimensions; nets provided",
+      "lights": true,
+      "open_play_times": "Open daily 7:00 a.m. to 10:00 p.m. Courts are reservation-based (30, 60, or 90 minutes) rather than free walk-up open play.",
+      "beginner_friendly_notes": "Public facility operated by Lifetime Activities with no membership required. Good option if you want a guaranteed lighted court with friends; SF residents can book 8 days ahead and non-residents 7 days ahead.",
+      "fees": "SF residents: $10/hr non-prime (Mon to Fri, 7:00 a.m. to 3:00 p.m.) or $12/hr prime (Mon to Fri 3:00 p.m. to 10:00 p.m., Sat and Sun 7:00 a.m. to 10:00 p.m.); $5/hr for seniors 65+ and veterans non-prime; youth 17 and under free weekdays 7:00 a.m. to 6:00 p.m. Non-residents: $16/hr non-prime, $20/hr prime.",
+      "source_url": "https://www.lifetimeactivities.com/san-francisco/court-reservations-policies/",
+      "source_label": "Lifetime Activities: Goldman Tennis Center Court Reservations",
+      "last_checked": "2026-12-18"
+    }
+  ]
+}
