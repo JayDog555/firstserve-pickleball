@@ -57,6 +57,7 @@ Source lives in `src/`. The build writes HTML, CSS, `sitemap.xml`, and `robots.t
 | `src/pages/warm-up.md` | `dist/guides/warm-up/index.html` |
 | `src/pages/first-tournament.md` | `dist/guides/first-tournament/index.html` |
 | `src/pages/how-to-play.md` | `dist/guides/how-to-play/index.html` |
+| `src/pages/leagues-and-ladders.md` | `dist/guides/leagues-and-ladders/index.html` |
 | `src/rollout.json` | national cities hub at `dist/cities/index.html` |
 | `src/cities/*.json` | `dist/cities/<slug>/index.html` |
 | `src/partials/aikai.html` | inserted wherever `{{FEATURE:aikai}}` appears, if `features.aikai` is true |
@@ -100,6 +101,7 @@ National guides:
 - How to warm up for pickleball: a simple beginner routine (live)
 - Your first pickleball tournament: a beginner's guide (live)
 - How to play pickleball: the basic rules for beginners (live)
+- Pickleball leagues and ladders for beginners: how they work (live)
 - Coach Referral Program (live)
 - Featured listings (live)
 
@@ -109,7 +111,7 @@ City rollout (only live cities are linked on the site; coming-soon names are pla
 - South Central: Austin, TX (live), Dallas, TX (live), Houston, TX (live), San Antonio, TX (live)
 - Midwest: Chicago, IL (live), Indianapolis, IN (live), Minneapolis, MN (live), Columbus, OH (live)
 - Southeast: Atlanta, GA (live), Nashville, TN (live), Charlotte, NC (live), Raleigh, NC (live), Tampa, FL (live), Orlando, FL (live), Miami, FL (live), Naples, FL (live)
-- Northeast: New York City (live), Boston (live), Philadelphia (live), Washington, DC (live)
+- Northeast: New York City (live), Boston (live), Philadelphia (live), Pittsburgh (live), Washington, DC (live)
 
 Edit the rollout in `src/rollout.json`. When you add a matching `src/cities/<slug>.json` file, the hub turns that name into a link automatically.
 

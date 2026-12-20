@@ -1,0 +1,129 @@
+{
+  "slug": "pittsburgh-pa",
+  "name": "Pittsburgh",
+  "region": "Pennsylvania",
+  "intro": "Beginner-friendly pickleball open play in Pittsburgh, Pennsylvania. Listings below are verified from the City of Pittsburgh CitiParks pickleball and recreation center pages and The Pickleball Warehouse official website. Outdoor public courts are spread across city parks led by Washington's Landing (10 courts), CitiParks runs indoor drop-in sessions at five neighborhood recreation centers, and The Pickleball Warehouse offers 19 dedicated indoor courts with daily leveled open play.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "The Pickleball Warehouse",
+      "address": "6815 Hamilton Avenue, Pittsburgh, PA 15208",
+      "court_info": "19 dedicated indoor pickleball courts grouped by skill level (Beginner Courts, Green Room intermediate, Purple Room advanced); pro shop and on-site parking",
+      "lights": true,
+      "open_play_times": "Open play runs daily: Monday to Friday 8:00 a.m. to 9:00 p.m. (winter schedule Wednesdays end open play at 6:00 p.m. for League Night); Saturday and Sunday 9:00 a.m. to 6:00 p.m.",
+      "beginner_friendly_notes": "Dedicated Beginner Courts let newer players paddle-rack into friendly games without jumping into advanced courts. Demo paddles are available at the front desk, and clinics are offered for beginners.",
+      "fees": "$12 per day drop-in (no membership required); memberships listed at $90/month month-to-month, $85/month (12-month), or $950/year.",
+      "source_url": "https://thepickleballwarehouse.com/faqs",
+      "source_label": "The Pickleball Warehouse Hours & Directions",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Washington's Landing Park",
+      "address": "Herrs Island & Waterfront Drive, Pittsburgh, PA 15212",
+      "court_info": "10 outdoor pickleball courts listed on the CitiParks Pickleball page",
+      "lights": null,
+      "open_play_times": "Walk-up open play on unreserved courts using the CitiParks Pickleball Waiting System. Courts can also be reserved online up to one day in advance (no same-day reservations).",
+      "beginner_friendly_notes": "Largest public outdoor pickleball site listed by CitiParks, with 10 courts and a published waiting system for rotating into open play.",
+      "fees": "Walk-up open play on unreserved courts is free; check the CitiParks Pickleball Permits portal for current court reservation fees.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Schenley Park",
+      "address": "Forbes Avenue & Schenley Drive, Pittsburgh, PA 15213",
+      "court_info": "4 outdoor pickleball courts listed on the CitiParks Pickleball page",
+      "lights": null,
+      "open_play_times": "Walk-up open play on unreserved courts using the CitiParks Pickleball Waiting System. Online court reservations open up to one day in advance (no same-day reservations).",
+      "beginner_friendly_notes": "Central Oakland/Squirrel Hill park with 4 outdoor courts. Check the CitiParks permit portal before heading out if you want to confirm open court windows.",
+      "fees": "Walk-up open play on unreserved courts is free; check the CitiParks Pickleball Permits portal for current reservation fees.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Moore Park",
+      "address": "1801 Pioneer Avenue, Pittsburgh, PA 15226",
+      "court_info": "4 outdoor pickleball courts listed on the CitiParks Pickleball page",
+      "lights": null,
+      "open_play_times": "Walk-up open play on unreserved courts using the CitiParks Pickleball Waiting System. Online court reservations open up to one day in advance (no same-day reservations).",
+      "beginner_friendly_notes": "Neighborhood park in Brookline with 4 outdoor courts listed by CitiParks.",
+      "fees": "Walk-up open play on unreserved courts is free; check the CitiParks Pickleball Permits portal for current reservation fees.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "Frick Park (behind Blue Slide Playground)",
+      "address": "2005 Beechwood Boulevard, Pittsburgh, PA 15217",
+      "court_info": "3 outdoor pickleball courts located behind Blue Slide Playground",
+      "lights": null,
+      "open_play_times": "Walk-up open play on unreserved courts using the CitiParks Pickleball Waiting System. Online court reservations open up to one day in advance (no same-day reservations).",
+      "beginner_friendly_notes": "Squirrel Hill outdoor courts tucked behind Blue Slide Playground. Good neighborhood option when unreserved.",
+      "fees": "Walk-up open play on unreserved courts is free; check the CitiParks Pickleball Permits portal for current reservation fees.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "CitiParks Brookline Recreation Center",
+      "address": "1400 Oakridge Street, Pittsburgh, PA 15226",
+      "court_info": "Indoor gym pickleball at a CitiParks community recreation center",
+      "lights": true,
+      "open_play_times": "Tuesdays and Thursdays, 9:00 a.m. to 3:00 p.m.",
+      "beginner_friendly_notes": "Six-hour daytime indoor sessions twice a week, useful for beginners looking for weather-proof play in South Hills/Brookline.",
+      "fees": "Fee not published on the main CitiParks pickleball schedule; confirm current drop-in rules with the recreation center.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "CitiParks West Penn Recreation Center",
+      "address": "450 30th Street, Pittsburgh, PA 15219",
+      "court_info": "Indoor gym pickleball at a CitiParks community recreation center in Polish Hill",
+      "lights": true,
+      "open_play_times": "Mondays and Thursdays, 9:30 a.m. to 1:00 p.m.; Fridays, 5:30 p.m. to 8:30 p.m.",
+      "beginner_friendly_notes": "Offers both weekday morning play and a Friday evening indoor session for players who work standard daytime hours.",
+      "fees": "Fee not published on the main CitiParks pickleball schedule; confirm current drop-in rules with the recreation center.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "CitiParks Phillips Recreation Center",
+      "address": "201 Parkfield Street, Pittsburgh, PA 15210",
+      "court_info": "Indoor gym pickleball at a CitiParks community recreation center in Carrick",
+      "lights": true,
+      "open_play_times": "Mondays, 12:00 p.m. to 2:00 p.m.; Fridays, 9:00 a.m. to 3:00 p.m.",
+      "beginner_friendly_notes": "Community rec center indoor play with a long Friday daytime window.",
+      "fees": "Fee not published on the main CitiParks pickleball schedule; confirm current drop-in rules with the recreation center.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "CitiParks Arlington Recreation Center",
+      "address": "2201 Salisbury Street, Pittsburgh, PA 15210",
+      "court_info": "Indoor gym pickleball at a CitiParks community recreation center in Arlington",
+      "lights": true,
+      "open_play_times": "Mondays, 4:00 p.m. to 8:00 p.m.; Tuesdays, 10:00 a.m. to 1:00 p.m.",
+      "beginner_friendly_notes": "Includes a Monday late-afternoon and evening indoor window alongside Tuesday morning play.",
+      "fees": "Fee not published on the main CitiParks pickleball schedule; confirm current drop-in rules with the recreation center.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    },
+    {
+      "name": "CitiParks Magee Recreation Center",
+      "address": "745 Greenfield Avenue, Pittsburgh, PA 15217",
+      "court_info": "Indoor gym pickleball at a CitiParks community recreation center in Greenfield",
+      "lights": true,
+      "open_play_times": "Thursdays, 5:30 p.m. to 8:00 p.m.",
+      "beginner_friendly_notes": "Weeknight indoor session in Greenfield for after-work recreational play.",
+      "fees": "Fee not published on the main CitiParks pickleball schedule; confirm current drop-in rules with the recreation center.",
+      "source_url": "https://www.pittsburghpa.gov/Recreation-Events/Parks/Tennis/Pickleball",
+      "source_label": "City of Pittsburgh CitiParks Pickleball",
+      "last_checked": "2026-12-19"
+    }
+  ]
+}

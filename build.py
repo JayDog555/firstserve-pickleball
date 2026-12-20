@@ -328,6 +328,7 @@ def city_national_nav(config: dict) -> str:
         (href_for("/guides/how-to-play/", base_path), "How to play"),
         (href_for("/guides/eye-protection/", base_path), "Eye protection"),
         (href_for("/guides/paddle-care/", base_path), "Paddle care"),
+        (href_for("/guides/leagues-and-ladders/", base_path), "Leagues and ladders"),
     ]
     items = "".join(
         f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
@@ -350,7 +351,7 @@ def render_cities_hub(cities: list[dict], rollout: dict, base_path: str) -> str:
         "<h1>Cities across the United States</h1>",
         "<p class='lede'>Beginner pickleball open play near you, anywhere in the US.</p>",
         "<p>We add a city page only after venues are verified on official parks or venue "
-        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, San Francisco, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Kansas City, MO, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, and Washington, DC are live. Other cities on the rollout "
+        "websites. Orange County, CA, Los Angeles, CA, San Diego, CA, San Francisco, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Kansas City, MO, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, Pittsburgh, PA, and Washington, DC are live. Other cities on the rollout "
         "list are marked coming soon and are not linked until a page exists.</p>",
         "</article>",
     ]
@@ -407,6 +408,7 @@ BEGINNER_GUIDES = [
     ("/guides/warm-up/", "How to warm up", "A simple 5 to 10 minute routine before you play, and how warm-ups work at open play."),
     ("/guides/first-tournament/", "Your first tournament", "How divisions, registration, round robin and double elimination brackets, and tournament day usually work."),
     ("/guides/how-to-play/", "How to play", "The basic rules on one page: the serve, the two-bounce rule, the kitchen, scoring, and common faults."),
+    ("/guides/leagues-and-ladders/", "Leagues and ladders", "How recreational leagues, ladder leagues, and flex leagues work for beginners."),
 ]
 
 FEATURED_CITY_PAGES = [

@@ -240,6 +240,10 @@
             {
               "name": "Philadelphia",
               "slug": "philadelphia-pa"
+            },
+            {
+              "name": "Pittsburgh",
+              "slug": "pittsburgh-pa"
             }
           ]
         },
