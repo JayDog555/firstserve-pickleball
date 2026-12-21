@@ -1,0 +1,81 @@
+{
+  "slug": "richmond-va",
+  "name": "Richmond",
+  "region": "Virginia",
+  "intro": "Beginner-friendly pickleball open play in the Richmond, Virginia metro area. Listings below are verified from Henrico County Recreation & Parks, Chesterfield County Parks & Recreation, Performance Pickleball RVA, and Bangers and Dinks official websites. Public outdoor options include the 24-court complex at Pouncey Tract Park in Glen Allen (open until midnight) and lighted county courts in Chesterfield, while two dedicated indoor clubs offer daily climate-controlled drop-in open play.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Performance Pickleball RVA",
+      "address": "8641 Quioccasin Rd, Henrico, VA 23229",
+      "court_info": "12 dedicated indoor pickleball courts with free on-site parking in the Regency area of west Richmond",
+      "lights": true,
+      "open_play_times": "Open Monday to Friday 7:00 a.m. to 10:00 p.m., Saturday and Sunday 7:00 a.m. to 8:00 p.m. Daily leveled 2-hour open play sessions run throughout the day, including dedicated 3.0/Beginner Open Play blocks booked through PodPlay.",
+      "beginner_friendly_notes": "Non-members can drop into leveled open play sessions and group clinics when space is available. Separate 3.0/Beginner sessions let newer players rotate into matched games without stepping onto 4.0+ courts.",
+      "fees": "Listed drop-in open play sessions run $20 to $24 per 2-hour session for non-members; memberships are available for priority scheduling and member rates.",
+      "source_url": "https://www.myppb.com/play",
+      "source_label": "Performance Pickleball RVA Open Play & FAQ",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "name": "Bangers and Dinks",
+      "address": "1516 Koger Center Blvd, Richmond, VA 23235",
+      "court_info": "8 climate-controlled regulation indoor pickleball courts with permanent fencing, Pro-Cushion outdoor-style flooring, dink wall, pro shop, and lounge seating",
+      "lights": true,
+      "open_play_times": "Open play available daily 7:00 a.m. to 10:00 p.m. Walk-in open play is welcome without a membership; pre-registration is recommended for leveled open play and round robins.",
+      "beginner_friendly_notes": "All skill levels are welcome, with a dink wall for warming up between games and no 2-hour session cap on the day pass. The club uses outdoor court flooring, so bring outdoor pickleballs.",
+      "fees": "$18 public all-day open play pass (no membership required); memberships include unlimited open play.",
+      "source_url": "https://www.bangersanddinks.com/",
+      "source_label": "Bangers and Dinks Official Site",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "name": "Pouncey Tract Park",
+      "address": "4747 Pouncey Tract Road, Glen Allen, VA 23059",
+      "court_info": "24-court outdoor pickleball complex in Henrico County, plus restrooms, picnic shelters, and playground",
+      "lights": true,
+      "open_play_times": "Park is open daily dawn to dusk, with an official exception that the pickleball courts stay open until midnight.",
+      "beginner_friendly_notes": "One of the largest public pickleball complexes in the Richmond metro area, giving beginners plenty of courts to find open rotations or practice rallies.",
+      "fees": "Free public county park courts; check Henrico County Recreation & Parks for scheduled programs or reservations.",
+      "source_url": "https://henrico.gov/rec/places/pouncey-tract/",
+      "source_label": "Henrico County Recreation & Parks",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "name": "Rockwood Park (The Scott Pickleball Center)",
+      "address": "3401 Courthouse Road, North Chesterfield, VA 23236",
+      "court_info": "8 lighted dedicated outdoor pickleball courts, restrooms, picnic shelters, and walking trails",
+      "lights": true,
+      "open_play_times": "Public park hours daily; check Chesterfield County Parks & Recreation and the Pickleball Club of Chesterfield County for current organized play, clinics, and league times.",
+      "beginner_friendly_notes": "Long-running county pickleball hub with active local volunteer coordination, beginner classes, and regular open play across 8 dedicated courts.",
+      "fees": "Free public county park courts; check Chesterfield County Parks & Recreation for fee-based clinics or leagues.",
+      "source_url": "https://www.chesterfield.gov/Facilities/Facility/Details/Rockwood-Park-70",
+      "source_label": "Chesterfield County Parks & Recreation",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "name": "Harry G. Daniel Park at Iron Bridge",
+      "address": "6600 Whitepine Road, North Chesterfield, VA 23237",
+      "court_info": "6 lighted outdoor pickleball courts, restrooms, picnic shelters, and walking trails",
+      "lights": true,
+      "open_play_times": "Public park hours daily; check Chesterfield County Parks & Recreation for scheduled athletics or court reservations.",
+      "beginner_friendly_notes": "Six lighted outdoor courts in central Chesterfield provide a solid public option for evening play when Rockwood Park is busy.",
+      "fees": "Free public county park courts.",
+      "source_url": "https://www.chesterfield.gov/Facilities/Facility/Details/Harry-G-Daniel-Park-at-Iron-Bridge-47",
+      "source_label": "Chesterfield County Parks & Recreation",
+      "last_checked": "2026-12-20"
+    },
+    {
+      "name": "Cogbill Park",
+      "address": "6700 Cogbill Road, Chesterfield, VA 23832",
+      "court_info": "4 outdoor pickleball courts, restrooms, water fountains, playground, and walking trail",
+      "lights": null,
+      "open_play_times": "Courts are available on a first-come, first-use basis per the Chesterfield County facility page.",
+      "beginner_friendly_notes": "Smaller neighborhood park setup with four courts that works well for casual beginner games and partner practice.",
+      "fees": "Free public county park courts.",
+      "source_url": "https://www.chesterfield.gov/Facilities/Facility/Details/Cogbill-Park-451",
+      "source_label": "Chesterfield County Parks & Recreation",
+      "last_checked": "2026-12-20"
+    }
+  ]
+}

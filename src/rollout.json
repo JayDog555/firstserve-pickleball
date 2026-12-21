@@ -210,6 +210,15 @@
               "slug": "naples-fl"
             }
           ]
+        },
+        {
+          "state": "Virginia",
+          "cities": [
+            {
+              "name": "Richmond",
+              "slug": "richmond-va"
+            }
+          ]
         }
       ]
     },
