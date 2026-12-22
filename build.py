@@ -411,6 +411,7 @@ BEGINNER_GUIDES = [
     ("/guides/how-to-play/", "How to play", "The basic rules on one page: the serve, the two-bounce rule, the kitchen, scoring, and common faults."),
     ("/guides/leagues-and-ladders/", "Leagues and ladders", "How recreational leagues, ladder leagues, and flex leagues work for beginners."),
     ("/guides/playing-in-the-wind/", "Playing in the wind", "How to adjust serves, returns, dinks, and lobs in downwind, upwind, and crosswind conditions."),
+    ("/guides/skinny-singles/", "Skinny singles", "How to play half-court singles with two players, including straight-ahead and cross-court setups, scoring, and beginner drills."),
 ]
 
 FEATURED_CITY_PAGES = [

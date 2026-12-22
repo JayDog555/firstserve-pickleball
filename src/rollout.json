@@ -219,6 +219,15 @@
               "slug": "richmond-va"
             }
           ]
+        },
+        {
+          "state": "South Carolina",
+          "cities": [
+            {
+              "name": "Charleston",
+              "slug": "charleston-sc"
+            }
+          ]
         }
       ]
     },

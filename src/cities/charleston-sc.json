@@ -1,0 +1,93 @@
+{
+  "slug": "charleston-sc",
+  "name": "Charleston",
+  "region": "South Carolina",
+  "intro": "Beginner-friendly pickleball open play in the Charleston, South Carolina metro area, including James Island and Mount Pleasant. Listings below are verified from the Town of Mount Pleasant Recreation Department, Dill Dinkers Charleston, Pickleball Kingdom Belle Hall, and Crush Yard Charleston official websites. Public options include free indoor gym drop-in and outdoor courts in Mount Pleasant, alongside three dedicated climate-controlled indoor clubs that welcome non-members.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Dill Dinkers Charleston",
+      "address": "1742 Signal Point Road, Building 3, Charleston, SC 29412",
+      "court_info": "6 regulation-sized climate-controlled indoor courts with Premium Pro Cushion surfaces, protective fencing, ball machine, restrooms with showers, and a pro shop",
+      "lights": true,
+      "open_play_times": "Standard club hours are Monday through Wednesday and Saturday through Sunday 8:00 a.m. to 9:00 p.m. (holiday and special hours vary). Scheduled open play blocks and beginner clinics are booked through the Dill Dinkers CourtReserve app.",
+      "beginner_friendly_notes": "Welcomes visitors without a membership and runs level-based clinics and coached sessions led by certified instructors. Individual court fencing keeps stray balls off neighboring courts during beginner games.",
+      "fees": "Listed open play sessions run $5 for members and $12 for visitors; memberships, private court rentals, and clinics are priced separately.",
+      "source_url": "https://locations.dilldinkers.com/locations/south-carolina/charleston/1742-signal-point-road/",
+      "source_label": "Dill Dinkers Charleston Official Site",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Pickleball Kingdom Belle Hall",
+      "address": "680 Long Point Road, Mount Pleasant, SC 29464",
+      "court_info": "9.5 climate-controlled indoor pickleball courts with pro-grade outdoor-style surfaces and lighting",
+      "lights": true,
+      "open_play_times": "Open Monday through Friday 6:00 a.m. to 9:00 p.m. and Saturday through Sunday 6:00 a.m. to 7:00 p.m. Check the club schedule for daily open play blocks and Pickleball 101 times.",
+      "beginner_friendly_notes": "Offers a free 1-hour Pickleball 101 beginner class led by a certified coach covering rules, scoring, and basics, with paddles and balls provided at no cost.",
+      "fees": "Pickleball 101 intro class is free; drop-in open play, court rentals, and memberships are available through the club.",
+      "source_url": "https://pickleballkingdom.com/clubs/belle-hall-sc/",
+      "source_label": "Pickleball Kingdom Belle Hall Official Site",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Crush Yard Charleston",
+      "address": "3365 S Morgans Point Rd, Mount Pleasant, SC 29466",
+      "court_info": "8 indoor pickleball courts with an on-site pro shop, restaurant, lounge, and paddles and balls available",
+      "lights": true,
+      "open_play_times": "Courts open Monday through Saturday 6:00 a.m. to 9:00 p.m. and Sunday 6:00 a.m. to 8:00 p.m. Morning drop-in runs 6:00 to 10:00 a.m., with additional open play sessions after 10:00 a.m. listed in the Crush Yard Go app.",
+      "beginner_friendly_notes": "Open to the public with no pass required, paddles and balls available on site, and pro-led beginner clinics covering rules, scoring, and serving.",
+      "fees": "Open play starts at $15 per session for non-passholders ($5 for passholders); hourly court rentals start at $48 per hour.",
+      "source_url": "https://crushyard.com/locations/charleston/pickleball",
+      "source_label": "Crush Yard Charleston Official Site",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Park West Gym (Mount Pleasant Recreation)",
+      "address": "1251 Park West Boulevard, Mount Pleasant, SC 29466",
+      "court_info": "6 indoor gym pickleball courts with nets provided for players to set up",
+      "lights": true,
+      "open_play_times": "Free indoor drop-in play on Tuesdays and Thursdays 8:00 a.m. to 12:00 p.m. Check the Town of Mount Pleasant pickleball page for holiday closures and temporary gym moves.",
+      "beginner_friendly_notes": "All players must sign in on arrival. Bring your own paddle and indoor balls; nets are supplied by the gym, and only water is allowed on the gym floor.",
+      "fees": "Free public drop-in play.",
+      "source_url": "https://www.tompsc.com/1120/Pickleball",
+      "source_label": "Town of Mount Pleasant Recreation Department",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "The Deb Gym at Town Hall (Mount Pleasant Recreation)",
+      "address": "100 Ann Edwards Lane, Mount Pleasant, SC 29464",
+      "court_info": "4 indoor gym pickleball courts with nets provided for players to set up",
+      "lights": true,
+      "open_play_times": "Free indoor drop-in play on Mondays 1:00 to 3:00 p.m., Wednesdays 9:00 a.m. to 12:00 p.m., and Fridays 8:00 a.m. to 12:00 p.m. Check the town page for holiday closures.",
+      "beginner_friendly_notes": "Also hosts small-group adult beginner clinics (capped at 8 players) through Mount Pleasant Recreation. Sign-in is required for drop-in play; bring your own paddle and balls.",
+      "fees": "Free public drop-in play; instructional clinics are $50 for Mount Pleasant residents and $80 for non-residents.",
+      "source_url": "https://www.tompsc.com/1120/Pickleball",
+      "source_label": "Town of Mount Pleasant Recreation Department",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Miriam Brown Community Center (Mount Pleasant Recreation)",
+      "address": "118 Royall Avenue, Mount Pleasant, SC 29464",
+      "court_info": "4 outdoor pickleball courts",
+      "lights": null,
+      "open_play_times": "First-come, first-served outdoor play, with an open play group meeting daily 7:00 to 11:00 a.m. No open play during community center operating hours (Monday to Friday 2:30 to 6:30 p.m. and Saturday 11:00 a.m. to 3:30 p.m. from September to May; Monday to Friday 11:30 a.m. to 3:30 p.m. from June to August).",
+      "beginner_friendly_notes": "Nets are available weekdays 8:30 a.m. to 5:00 p.m. from the G.M. Darby Building; bring your own paddles and outdoor balls. Mount Pleasant Recreation also offers beginner clinics here.",
+      "fees": "Free public outdoor courts; clinics are fee-based through Mount Pleasant Recreation.",
+      "source_url": "https://www.tompsc.com/1120/Pickleball",
+      "source_label": "Town of Mount Pleasant Recreation Department",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "name": "Park West Tennis Courts (Mount Pleasant Recreation)",
+      "address": "1251 Park West Boulevard, Mount Pleasant, SC 29466",
+      "court_info": "4 lighted outdoor courts",
+      "lights": true,
+      "open_play_times": "First-come, first-served public play; organized open play group meets Mondays, Tuesdays, and Wednesdays 6:00 to 8:00 p.m. (reserve via TeamReach code 29466). Town tennis pros have court priority for lessons.",
+      "beginner_friendly_notes": "Nets are available from the Program Building beside the courts Monday through Friday 8:00 a.m. to 5:00 p.m.; bring your own net outside business hours, plus paddles and outdoor balls.",
+      "fees": "Free public outdoor courts.",
+      "source_url": "https://www.tompsc.com/1120/Pickleball",
+      "source_label": "Town of Mount Pleasant Recreation Department",
+      "last_checked": "2026-12-21"
+    }
+  ]
+}
