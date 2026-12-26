@@ -4,7 +4,7 @@ meta_description: Find beginner-friendly pickleball open play near you, anywhere
 permalink: /
 ---
 
-**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, San Francisco, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Kansas City, MO, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, Pittsburgh, PA, Richmond, VA, Charleston, SC, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
+**{{site_name}}** helps you find beginner pickleball open play near you, anywhere in the US, and choose first gear without overspending. We publish verified city pages one at a time. Orange County, CA, Los Angeles, CA, San Diego, CA, San Francisco, CA, Phoenix, AZ, Las Vegas, NV, Portland, OR, Seattle, WA, Salt Lake City, UT, Denver, CO, Austin, TX, Dallas, TX, Houston, TX, San Antonio, TX, Chicago, IL, Indianapolis, IN, Minneapolis, MN, Columbus, OH, Kansas City, MO, Atlanta, GA, Nashville, TN, Charlotte, NC, Raleigh, NC, Tampa, FL, Orlando, FL, Miami, FL, Naples, FL, New York City, NY, Boston, MA, Philadelphia, PA, Pittsburgh, PA, Richmond, VA, Charleston, SC, Sacramento, CA, and Washington, DC are live, and we add a city only after we check official parks or venue websites.
 
 We focus on two practical questions:
 
@@ -57,6 +57,7 @@ Looking for another city? See the [US city list](/cities/), including places on 
 - [Pickleball leagues and ladders for beginners](guides/leagues-and-ladders/): how ladder leagues, fixed-partner doubles leagues, and flex leagues work, how to pick a skill division, and what to check before signing up.
 - [Playing pickleball in the wind](guides/playing-in-the-wind/): how to adjust your serve, return, dinks, and lobs in downwind, upwind, and crosswind conditions, plus what the rulebook says about switching ends.
 - [Skinny singles in pickleball](guides/skinny-singles/): how to play half-court singles with two players, straight-ahead vs. cross-court setups, scoring, and beginner drills.
+- [Lobs and overheads in pickleball for beginners](guides/lobs-and-overheads/): how to move back safely without backpedaling, when to let a deep lob bounce, partner calls like "mine," "yours," and "switch," basic overhead form, and when a lob is worth hitting.
 - [Coach Referral Program](/coaches/): for pickleball coaches and instructors anywhere in the US. Students get 15% off with a numbered code. The code cannot be combined with holiday pricing or other promotions. Coaches earn $15 for each referred sale, and a free AIKAI Carbon 11.0 paddle (to use as a demo or to sell) after three referred sales plus a testimonial posted on the AIKAI site or wherever AIKAI shows up in search.
 
 {{FEATURE:aikai}}

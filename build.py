@@ -412,6 +412,7 @@ BEGINNER_GUIDES = [
     ("/guides/leagues-and-ladders/", "Leagues and ladders", "How recreational leagues, ladder leagues, and flex leagues work for beginners."),
     ("/guides/playing-in-the-wind/", "Playing in the wind", "How to adjust serves, returns, dinks, and lobs in downwind, upwind, and crosswind conditions."),
     ("/guides/skinny-singles/", "Skinny singles", "How to play half-court singles with two players, including straight-ahead and cross-court setups, scoring, and beginner drills."),
+    ("/guides/lobs-and-overheads/", "Lobs and overheads", "How to handle a lob safely, when to let a deep lob bounce, partner calls, basic overhead form, and when to lob as a beginner."),
 ]
 
 FEATURED_CITY_PAGES = [

@@ -1,0 +1,81 @@
+{
+  "slug": "sacramento-ca",
+  "name": "Sacramento",
+  "region": "California",
+  "intro": "Beginner-friendly pickleball in the Sacramento, California metro area, including Citrus Heights, Rancho Cordova, Mather, and Gold River. Listings below are verified from City of Sacramento, Sunrise Recreation and Park District, Cordova Recreation and Park District, Southgate Recreation and Park District, Spare Time Indoors, and The Picklr official websites. Public options include dedicated lighted courts at Rusch Community Park, shared tennis and pickleball courts in city and district parks, and weekday indoor drop-in at Mather Sports Center, alongside two indoor clubs.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Rusch Community Park (Sunrise Recreation and Park District)",
+      "address": "7801 Auburn Boulevard, Citrus Heights, CA 95610",
+      "court_info": "12 fully dedicated, fenced-in, resurfaced pickleball courts; restrooms and off-street parking on site",
+      "lights": true,
+      "open_play_times": "Park hours are sunrise to sunset, and the pickleball court lights stay on until 10:00 p.m. unless later by permit. The Sunrise Pickleball Club runs member-only drop-in sessions Monday to Friday and Sunday, 7:00 a.m. to 12:00 p.m. and 5:00 p.m. to 10:00 p.m. The district does not list a public open play schedule. Courts may be closed for tournaments on posted dates.",
+      "beginner_friendly_notes": "Dedicated pickleball courts with fencing, so you do not share lines with tennis players. Sunrise Recreation and Park District says it has partnered with REC to offer pickleball lessons. The Sunrise Pickleball Club welcomes all ages and ability levels, but its drop-in sessions require membership.",
+      "fees": "The official district pages do not list a fee for court use.",
+      "source_url": "https://www.sunriseparks.com/pickleball",
+      "source_label": "Sunrise Recreation and Park District Pickleball",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "name": "Mather Sports Center (Cordova Recreation and Park District)",
+      "address": "3755 Schriever Avenue, Mather, CA 95655",
+      "court_info": "Indoor gymnasium drop-in pickleball. The district page does not list the number of courts.",
+      "lights": null,
+      "open_play_times": "Adult pickleball drop-in is listed Monday to Friday, 9:00 a.m. to noon. Note that the same page lists facility hours as Monday to Friday noon to 9:00 p.m. and Saturday and Sunday 8:00 a.m. to 6:00 p.m., so call 916-362-1704 to confirm drop-in times before you go.",
+      "beginner_friendly_notes": "Scheduled indoor adult drop-in run by the park district. The district page does not say whether paddles or balls are available to borrow, so bring your own.",
+      "fees": "Drop-in is $6 per person. Students 18 and younger with a valid school ID and military with a valid military ID pay $3. A 10-visit punch card is $37, and individual membership is $26 per month.",
+      "source_url": "https://www.cordovarpd.gov/270/Mather-Sports-Center",
+      "source_label": "Cordova Recreation and Park District: Mather Sports Center",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "name": "Eagle's Nest Park (Cordova Recreation and Park District)",
+      "address": "11810 Chrysanthy Boulevard, Rancho Cordova, CA 95742",
+      "court_info": "Dual-striped tennis and pickleball courts, described by the district as lit for night time use. The district page does not list the number of courts.",
+      "lights": true,
+      "open_play_times": "Park hours are sunrise to sunset. The district page does not list scheduled open play times.",
+      "beginner_friendly_notes": "Shared tennis and pickleball courts in a community park with playgrounds, a covered picnic pavilion, and open lawn. Bring your own paddle and ball, and a net if the courts do not have pickleball nets set up; the district page does not say whether nets are provided.",
+      "fees": "The official district page does not list a fee for court use.",
+      "source_url": "https://www.cordovarpd.gov/256/Eagles-Nest-Park",
+      "source_label": "Cordova Recreation and Park District: Eagle's Nest Park",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "name": "Southside Park (City of Sacramento)",
+      "address": "2115 6th Street, Sacramento, CA",
+      "court_info": "Two lighted tennis courts, each with pickleball striping; restroom on site",
+      "lights": true,
+      "open_play_times": "The official park page does not list court hours or scheduled open play times.",
+      "beginner_friendly_notes": "Shared tennis courts with pickleball lines in a central city park. Bring your own paddle, ball, and a portable net if pickleball nets are not set up; the city page does not say whether nets are provided.",
+      "fees": "The official city page does not list a fee for court use.",
+      "source_url": "https://www.cityofsacramento.gov/ypce/parks/park-directory/s-t/southside-park.html",
+      "source_label": "City of Sacramento: Southside Park",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "name": "Spare Time Indoors (Gold River)",
+      "address": "11205 Pyrites Way, Gold River, CA 95670",
+      "court_info": "14 climate-controlled indoor pickleball courts under tournament-level lighting",
+      "lights": true,
+      "open_play_times": "Club hours are Monday to Saturday 8:00 a.m. to 10:00 p.m. and Sunday 8:00 a.m. to 8:00 p.m., with holiday hours posted separately (closed Christmas Day). Open play runs seven days a week and is organized by skill level. The December schedule listed weekend open play 8:00 a.m. to 8:00 p.m. and several hosted sessions on weekdays and evenings. Check the club schedule for current times.",
+      "beginner_friendly_notes": "Open play is organized by skill level, and the club offers private lessons, clinics, leagues, and socials. Guests come in with a member. The December schedule listed some drill sessions for levels 2.0 to 4.0.",
+      "fees": "Indoors pickleball membership is $49 per month. The December schedule listed open play as free for indoor members and $15 for guests.",
+      "source_url": "https://www.sparetimesportsclubs.com/indoors/pickleball/",
+      "source_label": "Spare Time Indoors Pickleball Official Site",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "name": "The Picklr Rancho Cordova",
+      "address": "11135 Trade Center Drive, Suite 110, Rancho Cordova, CA 95670",
+      "court_info": "10 dedicated indoor pickleball courts with outdoor-style surfaces, pro-grade lighting, sound baffling, a pro shop, and locker rooms",
+      "lights": true,
+      "open_play_times": "Courts can be booked in advance or used for walk-in open play, and booking runs through the Picklr app. The official location page does not list club hours or open play times.",
+      "beginner_friendly_notes": "Offers a free Pickleball 101 class for new players, with no experience or equipment needed, plus beginner clinics and intro sessions.",
+      "fees": "Memberships listed on the page range from $109 to $189 per month for adults, with a 3% credit card surcharge at checkout. Non-members can book a court for a single session; the page does not list a single-session price.",
+      "source_url": "https://thepicklr.com/location/rancho-cordova/",
+      "source_label": "The Picklr Rancho Cordova Official Site",
+      "last_checked": "2026-12-25"
+    }
+  ]
+}
