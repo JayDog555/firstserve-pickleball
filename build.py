@@ -413,6 +413,7 @@ BEGINNER_GUIDES = [
     ("/guides/playing-in-the-wind/", "Playing in the wind", "How to adjust serves, returns, dinks, and lobs in downwind, upwind, and crosswind conditions."),
     ("/guides/skinny-singles/", "Skinny singles", "How to play half-court singles with two players, including straight-ahead and cross-court setups, scoring, and beginner drills."),
     ("/guides/lobs-and-overheads/", "Lobs and overheads", "How to handle a lob safely, when to let a deep lob bounce, partner calls, basic overhead form, and when to lob as a beginner."),
+    ("/guides/volleys/", "Volleys", "When volleys are allowed, the ready position, the punch volley, blocking hard drives, and the kitchen rules for volleys."),
 ]
 
 FEATURED_CITY_PAGES = [

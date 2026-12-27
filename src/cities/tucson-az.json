@@ -1,0 +1,69 @@
+{
+  "slug": "tucson-az",
+  "name": "Tucson",
+  "region": "Arizona",
+  "intro": "Beginner-friendly pickleball in Tucson, Arizona. Listings below are verified from City of Tucson Parks and Recreation, Reffkin Tennis Center, and Pima County's Kino Sports Complex official websites. Public options include first-come, first-served outdoor courts at city parks, the staffed Himmel Tennis and Pickleball Center, and reservable lighted courts at Kino Sports Complex.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Morris K. Udall Park (City of Tucson)",
+      "address": "7290 E. Tanque Verde Rd., Tucson, AZ 85715",
+      "court_info": "The City of Tucson Sports Unit lists 12 outdoor pickleball courts at Morris K. Udall Park, available on a first-come, first-served basis. The park page lists pickleball courts among its features.",
+      "lights": null,
+      "open_play_times": "Park hours are 6 a.m. to 10:30 p.m. The city does not list scheduled open play times for these courts.",
+      "beginner_friendly_notes": "First-come, first-served outdoor courts in a large metro park. The city says only league play and tournaments can be reserved outside of open play. Bring your own paddle and ball.",
+      "fees": "The official pages do not list a fee for casual court use. The Sports Unit lists pickleball court reservation fees for organized tournament use: $8 per day for city residents and $12 per day for non-city residents.",
+      "source_url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Morris-K.-Udall-Park",
+      "source_label": "City of Tucson: Morris K. Udall Park (court count from the City of Tucson Sports Unit page)",
+      "last_checked": "2026-12-26"
+    },
+    {
+      "name": "Rolling Hills Park (City of Tucson)",
+      "address": "8820 E. 29th St., Tucson, AZ 85710",
+      "court_info": "The City of Tucson Sports Unit lists 2 outdoor pickleball courts at Rolling Hills, available on a first-come, first-served basis. The park page lists pickleball courts and tennis courts among its features.",
+      "lights": null,
+      "open_play_times": "Park hours are 6 a.m. to 10:30 p.m. The city does not list scheduled open play times for these courts.",
+      "beginner_friendly_notes": "Small neighborhood park with first-come, first-served courts. Bring your own paddle and ball.",
+      "fees": "The official pages do not list a fee for casual court use.",
+      "source_url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Rolling-Hills-Park",
+      "source_label": "City of Tucson: Rolling Hills Park (court count from the City of Tucson Sports Unit page)",
+      "last_checked": "2026-12-26"
+    },
+    {
+      "name": "CSM Martin R. \"Gunny\" Barreras Memorial Park (City of Tucson)",
+      "address": "5890 S. Campbell Av., Tucson, AZ 85706",
+      "court_info": "The City of Tucson Sports Unit lists 3 outdoor pickleball courts, available on a first-come, first-served basis. The park page lists pickleball courts among its features.",
+      "lights": null,
+      "open_play_times": "Park hours are 6 a.m. to 10:30 p.m. The city does not list scheduled open play times for these courts.",
+      "beginner_friendly_notes": "First-come, first-served outdoor courts in a south Tucson park with restrooms. Bring your own paddle and ball.",
+      "fees": "The official pages do not list a fee for casual court use.",
+      "source_url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/CSM-Martin-R.-Gunny-Barreras-Memorial-Park",
+      "source_label": "City of Tucson: CSM Martin R. \"Gunny\" Barreras Memorial Park (court count from the City of Tucson Sports Unit page)",
+      "last_checked": "2026-12-26"
+    },
+    {
+      "name": "Himmel Tennis and Pickleball Center (Reffkin Tennis Center, City of Tucson)",
+      "address": "Himmel Park, 1000 N. Tucson Blvd., Tucson, AZ 85716. The Reffkin Tennis Center page for the center lists 50 S. Alvernon Way, Tucson, AZ 85711.",
+      "court_info": "The City of Tucson Sports Unit lists 6 pickleball courts at Himmel Park, managed by Reffkin Tennis Center. The center's page says courts are first come, first served unless reserved in advance.",
+      "lights": null,
+      "open_play_times": "The center lists court hours of 8 a.m. to 9 p.m. from November to March, and 7 a.m. to 9 p.m. from April to October. It does not list scheduled open play times.",
+      "beginner_friendly_notes": "Staffed tennis and pickleball center inside Himmel Park. Call (520) 449-5580 to reserve a court in advance. The center does not say whether paddles or balls are available to borrow.",
+      "fees": "Daily court fees are per person for 90 minutes. Daytime: adults $4 resident, $5.50 non-resident; seniors 60+ and military $3 resident, $3.50 non-resident; juniors under 18 $2 resident, $2.50 non-resident. Evening, plus a light fee: adults $6 resident, $7.50 non-resident; seniors and military $5 resident, $5.50 non-resident; juniors $4 resident, $4.50 non-resident. The light fee begins at 4:30 p.m. from September to May and at 5:30 p.m. from June to August.",
+      "source_url": "https://www.reffkintenniscenter.com/himmel-tennis/",
+      "source_label": "Reffkin Tennis Center: Himmel Tennis and Pickleball Center",
+      "last_checked": "2026-12-26"
+    },
+    {
+      "name": "Kino Sports Complex pickleball courts (Pima County)",
+      "address": "Kino South Complex. The venue details list 2343 E. Benson Highway, Tucson, AZ 85713, and the location section lists 2343 E. Tournament Way, Tucson, AZ 85714 (spelled \"Tourament\" on the page).",
+      "court_info": "20 competition-style lighted pickleball courts, with spectator seating, restroom and locker facilities, and a picnic area.",
+      "lights": true,
+      "open_play_times": "Reservations are required for all pickleball courts, and courts can be reserved up to two weeks in advance online. The page lists new hours starting January 1, 2027: Monday to Friday evenings 5:00 p.m. to 10:00 p.m., and Saturday and Sunday mornings 8:00 a.m. to 12:00 p.m. and evenings 5:00 p.m. to 10:00 p.m. The schedule is subject to change based on events. The page does not list drop-in open play.",
+      "beginner_friendly_notes": "Reserved courts rather than drop-in play, so you play with your own group. Kino does not provide paddles or balls, so bring your own. Anyone under 16 must be accompanied by an adult. No pets are allowed.",
+      "fees": "$10 an hour to reserve a court in advance.",
+      "source_url": "https://www.kinosportscomplex.com/venue/pickleball",
+      "source_label": "Kino Sports Complex (Pima County): Pickleball Court Hours",
+      "last_checked": "2026-12-26"
+    }
+  ]
+}
