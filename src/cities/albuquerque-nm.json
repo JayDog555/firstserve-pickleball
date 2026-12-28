@@ -1,0 +1,81 @@
+{
+  "slug": "albuquerque-nm",
+  "name": "Albuquerque",
+  "region": "New Mexico",
+  "intro": "Beginner-friendly pickleball in Albuquerque, New Mexico. Listings below are verified from the City of Albuquerque Parks and Recreation pickleball page. Public options include two dedicated pickleball complexes, Manzano Mesa and Villela, plus shared tennis and pickleball courts at parks across the city. The city says courts are typically available on a first come, first serve basis, and play is limited to 1.5 hours when others are waiting.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Manzano Mesa Pickleball Complex (City of Albuquerque)",
+      "address": "501 Elizabeth SE, Albuquerque, NM",
+      "court_info": "The city lists Manzano Mesa as a dedicated pickleball complex with 33 courts, 21 of them lighted.",
+      "lights": true,
+      "open_play_times": "The city says Manzano Mesa is open from 6 a.m. to 10 p.m. daily. It does not list scheduled open play times. Courts are typically first come, first serve, with play limited to 1.5 hours when others are waiting.",
+      "beginner_friendly_notes": "Dedicated pickleball complex. City pickleball lessons for juniors and adults take place at Manzano Mesa. Bring your own paddle and ball unless a program says otherwise.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "name": "Villela Pickleball Courts (City of Albuquerque)",
+      "address": "4800 Cherokee NE, Albuquerque, NM",
+      "court_info": "The city lists Villela as a dedicated pickleball complex with 6 courts. The page spells the name \"Villela\" in the court table and \"Villella\" in the complexes section.",
+      "lights": null,
+      "open_play_times": "The city says Villella is open from 6 a.m. to 10 p.m. daily. It does not list scheduled open play times. Courts are typically first come, first serve, with play limited to 1.5 hours when others are waiting.",
+      "beginner_friendly_notes": "Dedicated pickleball complex with a smaller court count than Manzano Mesa. Bring your own paddle and ball.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "name": "Sierra Vista Tennis Complex (City of Albuquerque)",
+      "address": "5001 Montano Rd. NW, Albuquerque, NM",
+      "court_info": "The city lists Sierra Vista as shared tennis and pickleball courts, with 2 pickleball courts and 4 lined courts.",
+      "lights": null,
+      "open_play_times": "The city says courts at Sierra Vista can be reserved in advance by calling 505-767-5445. It does not list scheduled open play times.",
+      "beginner_friendly_notes": "Shared tennis and pickleball facility. Call ahead to reserve. Bring your own paddle and ball.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "name": "Pat Hurley Park (City of Albuquerque)",
+      "address": "3828 Rincon Rd NW, Albuquerque, NM",
+      "court_info": "The city lists Pat Hurley Park as shared tennis and pickleball courts, with 4 pickleball courts and 4 lined courts.",
+      "lights": null,
+      "open_play_times": "The city says Pat Hurley is open from 6 a.m. to 10 p.m. daily. It does not list scheduled open play times. Courts are typically first come, first serve, with play limited to 1.5 hours when others are waiting.",
+      "beginner_friendly_notes": "Shared courts in a city park. Bring your own paddle and ball.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "name": "Ventana Ranch Park (City of Albuquerque)",
+      "address": "10000 Universe NW, Albuquerque, NM",
+      "court_info": "The city lists Ventana Ranch Park as tennis courts with pickleball lines, with 12 lighted pickleball courts.",
+      "lights": true,
+      "open_play_times": "The city does not list hours or scheduled open play times for this park on its pickleball page. Courts are typically first come, first serve, with play limited to 1.5 hours when others are waiting.",
+      "beginner_friendly_notes": "Shared courts with pickleball lines on tennis courts. Bring your own paddle and ball.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "name": "Alamosa Park (City of Albuquerque)",
+      "address": "1100 Bataan SW, Albuquerque, NM",
+      "court_info": "The city lists Alamosa Park as tennis courts with pickleball lines, with 8 lighted pickleball courts.",
+      "lights": true,
+      "open_play_times": "The city does not list hours or scheduled open play times for this park on its pickleball page. Courts are typically first come, first serve, with play limited to 1.5 hours when others are waiting.",
+      "beginner_friendly_notes": "Shared courts with pickleball lines on tennis courts. Bring your own paddle and ball.",
+      "fees": "The official pickleball page does not list a fee for casual court use.",
+      "source_url": "https://www.cabq.gov/parksandrecreation/recreation/pickleball",
+      "source_label": "City of Albuquerque: Pickleball",
+      "last_checked": "2026-12-27"
+    }
+  ]
+}

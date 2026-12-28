@@ -42,6 +42,15 @@
           ]
         },
         {
+          "state": "New Mexico",
+          "cities": [
+            {
+              "name": "Albuquerque",
+              "slug": "albuquerque-nm"
+            }
+          ]
+        },
+        {
           "state": "Nevada",
           "cities": [
             {
