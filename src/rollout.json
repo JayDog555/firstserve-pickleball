@@ -94,6 +94,15 @@
               "slug": "denver-co"
             }
           ]
+        },
+        {
+          "state": "Idaho",
+          "cities": [
+            {
+              "name": "Boise",
+              "slug": "boise-id"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,81 @@
+{
+  "slug": "boise-id",
+  "name": "Boise",
+  "region": "Idaho",
+  "intro": "Beginner-friendly pickleball in Boise, Idaho. Listings below are verified from the City of Boise Parks and Recreation pickleball page. The city lists dedicated pickleball courts, courts where players bring their own nets, and shared dual use courts. The city requires non-marking court shoes and closes courts when they are covered with snow.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Hobble Creek Park (City of Boise)",
+      "address": "6050 N. Park Meadow Way, Boise, ID",
+      "court_info": "The city lists 12 dedicated pickleball courts and two tennis courts, with striping for four additional pickleball courts that the city says will be used for tournament play.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered.",
+      "beginner_friendly_notes": "Dedicated pickleball courts. The city's pickleball page also lists classes, lessons, and a pickleball ladder; classes require registration.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "name": "Eagle Rock Park (City of Boise)",
+      "address": "2150 E. Penitentiary Road, Boise, ID",
+      "court_info": "The city lists 2 dedicated pickleball courts.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered.",
+      "beginner_friendly_notes": "Two dedicated pickleball courts. Non-marking court shoes are required.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "name": "Castle Hills Park (City of Boise)",
+      "address": "5350 Eugene St, Boise, ID",
+      "court_info": "The city lists Castle Hills Park as a bring your own net location. The number of pickleball courts at this individual park is not published.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered. Play is limited to one hour if tennis or pickleball groups are waiting.",
+      "beginner_friendly_notes": "Bring a portable net. Groups set up and take down their nets each time they play. The city says equipment left at the courts is not protected.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "name": "Fairview Park (City of Boise)",
+      "address": "2300 W Idaho St, Boise, ID",
+      "court_info": "The city lists Fairview Park as a bring your own net location. The number of pickleball courts at this individual park is not published.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered. Play is limited to one hour if tennis or pickleball groups are waiting.",
+      "beginner_friendly_notes": "Bring a portable net. Groups set up and take down their nets each time they play. The city says equipment left at the courts is not protected.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "name": "Terry Day Park (City of Boise)",
+      "address": "1225 S Federal Way, Boise, ID",
+      "court_info": "The city lists Terry Day Park as a dual use court location. The number of courts at this individual park is not published.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered.",
+      "beginner_friendly_notes": "Shared courts. Non-marking court shoes are required.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "name": "Baggley Park (City of Boise)",
+      "address": "1410 E Parkcenter Blvd, Boise, ID",
+      "court_info": "The city lists Baggley Park as a dual use court location. The number of courts at this individual park is not published.",
+      "lights": null,
+      "open_play_times": "The city lists court hours as sunrise to sunset from October through March, and 8 a.m. to 8 p.m. from April through September. Scheduled open play times are not published. Courts cannot be reserved unless the city authorizes it, and the city has priority use. Courts are closed when snow covered.",
+      "beginner_friendly_notes": "Shared courts. Non-marking court shoes are required.",
+      "fees": "Not published on the official page.",
+      "source_url": "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/",
+      "source_label": "City of Boise Parks and Recreation: Adult Pickleball",
+      "last_checked": "2026-12-29"
+    }
+  ]
+}

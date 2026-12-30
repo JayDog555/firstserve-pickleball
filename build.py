@@ -415,6 +415,7 @@ BEGINNER_GUIDES = [
     ("/guides/lobs-and-overheads/", "Lobs and overheads", "How to handle a lob safely, when to let a deep lob bounce, partner calls, basic overhead form, and when to lob as a beginner."),
     ("/guides/volleys/", "Volleys", "When volleys are allowed, the ready position, the punch volley, blocking hard drives, and the kitchen rules for volleys."),
     ("/guides/beginner-mistakes/", "Beginner mistakes", "Common beginner mistakes and how to fix them, from staying at the baseline and hitting too hard to kitchen, serve, and scoring mix-ups."),
+    ("/guides/erne-and-atp/", "Erne and ATP", "What the Erne and around the post shots are, when each is legal, how to defend against them, and partner drills."),
 ]
 
 FEATURED_CITY_PAGES = [
