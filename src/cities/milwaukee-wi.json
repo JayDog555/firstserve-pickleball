@@ -1,0 +1,69 @@
+{
+  "slug": "milwaukee-wi",
+  "name": "Milwaukee",
+  "region": "Wisconsin",
+  "intro": "Beginner-friendly pickleball in Milwaukee, Wisconsin, and nearby Milwaukee County communities, including Franklin and West Milwaukee. Listings below are verified from Milwaukee County Parks and the Milwaukee Public Market. The outdoor county courts are listed for play from dawn to dusk. For indoor play from October 2026 through April 2027, the county lists morning open play with a beginner and social group at the Milwaukee County Sports Complex.",
+  "show_aikai_feature": true,
+  "venues": [
+    {
+      "name": "Milwaukee County Sports Complex (Milwaukee County Parks)",
+      "address": "6000 W. Ryan Rd., Franklin, WI",
+      "court_info": "Indoor fieldhouse. The county lists 4 nets for beginner and social pickleball, 4 for intermediate, and 2 for advanced.",
+      "lights": null,
+      "open_play_times": "Tuesday through Friday, 8 a.m. to noon, from October 13, 2026 through April 16, 2027. First come, first served. No new games may start within the last 10 minutes of the session.",
+      "beginner_friendly_notes": "The beginner and social group is for levels 2.5 and below. Bring your own balls and equipment. Adults must supervise children at all times.",
+      "fees": "$4 per person per day, or $30 for a rolling 30-day membership.",
+      "source_url": "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Sports-Complex",
+      "source_label": "Milwaukee County Parks: Sports Complex",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "name": "Riverwalk Commons (Milwaukee Public Market)",
+      "address": "423 N Water Street, Milwaukee, WI 53202",
+      "court_info": "Milwaukee County Parks lists 2 courts, operated by the Milwaukee Public Market and Business Improvement District #2.",
+      "lights": null,
+      "open_play_times": "First come, first served. Players rotate into games as courts become available. Milwaukee County Parks lists court hours as dawn to dusk. A scheduled open play timetable is not published.",
+      "beginner_friendly_notes": "The Milwaukee Public Market describes the courts as open to all skill levels. Bring your own equipment or borrow paddles and balls from the Milwaukee Public Market Management Office during regular Market hours by leaving a valid driver's license or state-issued ID until the equipment is returned.",
+      "fees": "Free community pickleball courts, according to the Milwaukee Public Market.",
+      "source_url": "https://milwaukeepublicmarket.org/about-us/riverwalk-commons",
+      "source_label": "Milwaukee Public Market: Riverwalk Commons",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "name": "Jackson Park (Milwaukee County Parks)",
+      "address": "3500 W. Forest Ave., Milwaukee, WI 53215",
+      "court_info": "Milwaukee County Parks lists 4 available pickleball courts.",
+      "lights": null,
+      "open_play_times": "Court hours are dawn to dusk. Courts are first come, first served unless reserved through Milwaukee County Parks. The county also says players can reserve open-play courts. Social league schedule posted by the county: Mondays, May 4 through Sept. 28, and Wednesdays, May 6 through Sept. 30, from 5:30 to 8:00 p.m. The county lists these social leagues as running from early May through September, with no open play on Memorial Day, Juneteenth, the Fourth of July, or Labor Day.",
+      "beginner_friendly_notes": "Courts are for pickleball only. No food, glass, or pets are allowed on the court.",
+      "fees": "Fees for first-come, first-served play are not published. The county lists $25 per participant per session for its seasonal Pickleball Open Play Social Leagues. Group permits are charged per hour per court; the rate is not published.",
+      "source_url": "https://www.milwaukee.gov/EN/Parks/Experience/Get-Active/Pickleball",
+      "source_label": "Milwaukee County Parks: Pickleball",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "name": "West Milwaukee Park (Milwaukee County Parks)",
+      "address": "5000 W. Burnham Street, West Milwaukee, WI 53219",
+      "court_info": "Milwaukee County Parks lists 6 available pickleball courts.",
+      "lights": null,
+      "open_play_times": "Court hours are dawn to dusk. Courts are first come, first served unless reserved through Milwaukee County Parks. The county also says players can reserve open-play courts. Social league schedule posted by the county: Tuesdays, May 5 through Sept. 29, from 5:30 to 8:00 p.m. The county lists these social leagues as running from early May through September, with no open play on Memorial Day, Juneteenth, the Fourth of July, or Labor Day.",
+      "beginner_friendly_notes": "Courts are for pickleball only. No food, glass, or pets are allowed on the court.",
+      "fees": "Fees for first-come, first-served play are not published. The county lists $25 per participant per session for its seasonal Pickleball Open Play Social Leagues. Group permits are charged per hour per court; the rate is not published.",
+      "source_url": "https://www.milwaukee.gov/EN/Parks/Experience/Get-Active/Pickleball",
+      "source_label": "Milwaukee County Parks: Pickleball",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "name": "Froemming Park (Milwaukee County Parks)",
+      "address": "8801 S. 51st Street, Franklin, WI 53132",
+      "court_info": "Milwaukee County Parks lists 6 available pickleball courts.",
+      "lights": null,
+      "open_play_times": "Court hours are dawn to dusk. Courts are first come, first served unless reserved through Milwaukee County Parks. The county also says players can reserve open-play courts. A scheduled open play timetable for this park is not published.",
+      "beginner_friendly_notes": "Courts are for pickleball only. No food, glass, or pets are allowed on the court.",
+      "fees": "Fees for first-come, first-served play are not published. Group permits are charged per hour per court; the rate is not published.",
+      "source_url": "https://www.milwaukee.gov/EN/Parks/Experience/Get-Active/Pickleball",
+      "source_label": "Milwaukee County Parks: Pickleball",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

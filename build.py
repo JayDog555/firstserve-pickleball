@@ -416,6 +416,7 @@ BEGINNER_GUIDES = [
     ("/guides/volleys/", "Volleys", "When volleys are allowed, the ready position, the punch volley, blocking hard drives, and the kitchen rules for volleys."),
     ("/guides/beginner-mistakes/", "Beginner mistakes", "Common beginner mistakes and how to fix them, from staying at the baseline and hitting too hard to kitchen, serve, and scoring mix-ups."),
     ("/guides/erne-and-atp/", "Erne and ATP", "What the Erne and around the post shots are, when each is legal, how to defend against them, and partner drills."),
+    ("/guides/choosing-a-doubles-partner/", "Choosing a doubles partner", "How to choose a doubles partner, what to agree on before a game, and how to play with a stronger or newer partner."),
 ]
 
 FEATURED_CITY_PAGES = [

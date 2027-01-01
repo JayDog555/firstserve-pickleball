@@ -179,6 +179,15 @@
               "slug": "kansas-city-mo"
             }
           ]
+        },
+        {
+          "state": "Wisconsin",
+          "cities": [
+            {
+              "name": "Milwaukee",
+              "slug": "milwaukee-wi"
+            }
+          ]
         }
       ]
     },
